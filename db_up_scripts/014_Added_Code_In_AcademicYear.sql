@@ -1,0 +1,2 @@
+ALTER TABLE AcademicYear
+ADD Code [NVARCHAR](50) NULL;

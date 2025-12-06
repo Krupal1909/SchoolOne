@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Great+Vibes&display=swap" rel="stylesheet" />
+        <!-- Bootstrap CSS -->
+        <link
+            rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+            integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+            crossorigin="anonymous"
+        />
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+            }
+
+            .card-profile {
+                margin-top: 30px;
+                text-align: center;
+            }
+
+            .card {
+                display: inline-block;
+                position: relative;
+                width: 100%;
+                margin-bottom: 30px;
+                border-radius: 6px;
+                color: rgba(0, 0, 0, 0.87);
+                background: white;
+                /* box-shadow: 0 2px 2px 0 rgb(0 0 0 / 14%), 0 3px 1px -2px rgb(0 0 0 / 20%), 0 1px 5px 0 rgb(0 0 0 / 12%); */
+            }
+
+            .card-profile .card-avatar,
+            .card-testimonial .card-avatar {
+                max-width: 130px;
+                max-height: 130px;
+                margin: -50px auto 0;
+                border-radius: 50%;
+                overflow: hidden;
+                box-shadow:
+                    0 16px 38px -12px rgb(0 0 0 / 56%),
+                    0 4px 25px 0px rgb(0 0 0 / 12%),
+                    0 8px 10px -5px rgb(0 0 0 / 20%);
+            }
+
+            .card img {
+                width: 100%;
+                height: auto;
+            }
+
+            .card .table {
+                padding: 15px 30px;
+            }
+
+            .table {
+                margin-bottom: 0px;
+            }
+
+            .card-caption {
+                margin-bottom: 0px;
+                font-weight: 700;
+                /* font-family: "Roboto Slab", "Times New Roman", serif; */
+            }
+
+            h4,
+            .h4 {
+                font-size: 1.3em;
+                line-height: 1.55em;
+            }
+
+            .card-caption,
+            .card-caption a {
+                color: #333;
+                text-decoration: none;
+            }
+
+            .section {
+                box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                -webkit-box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                -moz-box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                margin-top: 50px;
+                margin-left: 25%;
+                background: #0056ac;
+                padding: 60px 0 30px 0;
+                width: 500px;
+                border-radius: 10px;
+            }
+
+            .category {
+                margin-bottom: 20px;
+            }
+
+            .label-1 {
+                line-height: 32px;
+                /* text-align: left; */
+                font-weight: 700;
+                /* float: left; */
+                /* padding-left: 75px; */
+                /* width: 150px; */
+            }
+
+            .label-2 {
+                overflow: none;
+            }
+
+            .detail {
+                font-size: 24px;
+                line-height: 40px;
+                letter-spacing: 2px;
+                text-align: justify;
+            }
+
+            .table td,
+            .table th {
+                padding: 2px;
+            }
+
+            .border {
+                border: 1px solid #494949 !important;
+            }
+
+            hr {
+                border-top: 1px solid #494949;
+            }
+
+            .table-bordered {
+                border: 1px solid #494949 !important;
+            }
+
+            .table-bordered td,
+            .table-bordered th {
+                border: 1px solid #494949 !important;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="mt-5 mb-5">
+            <div class="row">
+                <div class="col-12" style="padding: 40px">
+                    <div class="border" style="padding: 5px">
+                        <span class="float-left">Affilation No. - {{InstituteAffiliationNo}}</span>
+                        <span class="float-right {{IsCancelled}}" style="color: red"><b>CANCELLED</b></span>
+                        <br />
+                        <h4 class="text-center">{{InstituteName}}</h4>
+                        <p class="text-center">
+                            {{InstituteAddressLine1}} {{InstituteAddressLine2}} {{InstituteCity}} {{InstituteState}} {{InstitutePinCode}}
+                        </p>
+                        <hr class="mb-0" />
+                        <div class="row">
+                            <div class="col-4">Receipt No {{InvoiceNo}}</div>
+                            <div class="col-4 text-center">{{AcademicYearTitle}}</div>
+                            <div class="col-4 text-right">Date: {{InvoiceDate}}</div>
+                        </div>
+                        <hr class="mt-0 mb-2" />
+                        <span>Name of Student &nbsp;&nbsp; <b>{{StudentFirstName}} {{StudentLastName}}</b></span>
+                        <span class="float-right">Class- <b>{{ClassName}}</b></span>
+                        <br />
+                        <span>Father's Name &nbsp; &nbsp;&nbsp; &nbsp; <b>{{StudentFatherName}}</b></span>
+                        <span class="float-right">SR No- <b>{{SchoolSrNo}}</b></span>
+                        <br />
+                        <span>Receipt of months &nbsp;<b>{{ReceiptOfMonths}}</b></span>
+                        <br />
+                        <table class="table table-bordered mt-2">
+                            <tr style="background-color: rgb(218, 218, 218)">
+                                <th class="text-center">Sr No.</th>
+                                <th class="text-center">Particular</th>
+                                <th class="text-center">Amount</th>
+                            </tr>
+                            {{{FeesData}}}
+                            <tr>
+                                <td colspan="2" class="text-right"><b>Total Amount&nbsp; &nbsp; </b></td>
+                                <td class="text-center">{{TotalAmount}}.00</td>
+                            </tr>
+                            <!-- <tr>
+                                <td colspan="2" class="text-right"><b>Late Fee Charges &nbsp; &nbsp; </b></td>
+                                <td class="text-center">{{LateFeesCharge}}.00</td>
+                            </tr> -->
+                            {{{LateFeesShow}}}
+                            <tr>
+                                <td colspan="2" class="text-right"><b>Discount &nbsp; &nbsp; </b></td>
+                                <td class="text-center">{{DiscountAmount}}.00</td>
+                            </tr>
+                            <!-- <tr style="background-color: rgb(218, 218, 218)">
+                                <td colspan="2" class="text-right"><b>GRANT TOTAL &nbsp; &nbsp; </b></td>
+                                <td class="text-center"><b>{{AmountPaid}}.00</b></td>
+                            </tr> -->
+                            {{{GrandTotal}}}
+                            <tr>
+                                <td colspan="2" class="text-right">Total Pending Fees &nbsp; &nbsp;</td>
+                                <td class="text-center">{{TotalPendingAmount}}.00</td>
+                            </tr>
+                        </table>
+                        <table class="table table-bordered mt-2" style="width: 70%">
+                            <tr style="background-color: rgb(218, 218, 218)">
+                                <th class="text-center">Payment Method</th>
+                                <th class="text-center">Amount</th>
+                            </tr>
+                            {{{PaymentMethod}}}
+                        </table>
+                        <span>Rs. in Words: &nbsp; <b>{{AmountPaidInWords}} ONLY</b></span>
+                        <hr class="mt-0" />
+                        <h6>Remarks:</h6>
+                        <span> * Subject to Proper Jurisdiction.</span>
+                        <br />
+                        <span> * Fee once deposit will not be paid return.</span>
+                        <br />
+                        <span> * E. & O.E.</span>
+                        <span class="float-right"><b>Signature &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; </b></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Optional JavaScript -->
+        <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+        <script
+            src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+            integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+            integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+            integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

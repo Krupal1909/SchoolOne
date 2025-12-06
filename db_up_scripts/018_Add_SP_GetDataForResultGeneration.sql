@@ -1,0 +1,175 @@
+-- CREATE OR ALTER PROCEDURE [dbo].[SP_GetDataForResultGeneration]
+-- @ResultConfigurationId INT,
+-- @LocationId INT,
+-- @BoardId INT,
+-- @ClassId INT,
+-- @SectionIds VARCHAR(MAX),
+-- @SubjectIds VARCHAR(MAX),
+-- @BranchId INT, 
+-- @AcademicYearId INT,
+-- AS
+-- BEGIN
+-- SET NOCOUNT ON;
+
+-- Declare @IsSecondaryConsidered AS bit, 
+-- 	@FinalExamTypeId AS INT,
+-- 	@SecondaryExamTypeIds AS nvarchar(250),
+-- 	@FinalExamIds AS nvarchar(250),
+-- 	@SecondaryExamIds AS nvarchar(250),
+-- 	@SecondaryExamPreference AS nvarchar(250),
+-- 	@MonthAndYear AS nvarchar(250),
+-- 	@AcademicYear AS nvarchar(250),
+-- 	@GradeSetId AS int,
+-- 	@SecondaryExamPercentage AS int;
+	
+-- Declare @finalExamMarks table(
+-- 	TableNo int not null,
+-- 	StudentId int NOT NULL,
+-- 	StudentName varchar(250) NOT NULL,
+-- 	ClassName varchar(250) NOT NULL,
+-- 	SectionName varchar(250) NULL,
+-- 	SubjectName varchar(250) NOT NULL,
+-- 	TotalMarks float NOT NULL,
+-- 	PassingMarks float NOT NULL,
+-- 	AchievedMarks float NOT NULL,
+-- 	ActualTotalMarks float NULL,
+-- 	ActualAchievedMarks float NULL,
+-- 	SubPercentage float NULL,
+-- 	Grade varchar(250) NULL,
+-- 	IsFinalExam int NOT NULL,
+-- 	IsFail int NULL
+-- )
+-- Declare @secondaryExamMarks table(
+-- 	TableNo int not null,
+-- 	StudentId int NOT NULL,
+-- 	StudentName varchar(250) NOT NULL,
+-- 	ClassName varchar(250) NOT NULL,
+-- 	SectionName varchar(250) NULL,
+-- 	SubjectName varchar(250) NOT NULL,
+-- 	TotalMarks float NOT NULL,
+-- 	PassingMarks float NOT NULL,
+-- 	AchievedMarks float NOT NULL,
+-- 	ActualTotalMarks float NULL,
+-- 	ActualAchievedMarks float NULL,
+-- 	SubPercentage float NULL,
+-- 	Grade varchar(250) NULL,
+-- 	IsFail int NULL
+-- )
+-- Declare @finalResult table(
+-- 	TableNo int not null,
+-- 	StudentId int NOT NULL,
+-- 	StudentName varchar(250) NOT NULL,
+-- 	ClassName varchar(250) NOT NULL,
+-- 	SectionName varchar(250) NULL,
+-- 	TotalMarks float NOT NULL,
+-- 	PassingMarks float NOT NULL,
+-- 	AchievedMarks float NOT NULL,
+-- 	ActualTotalMarks float NOT NULL,
+-- 	ActualAchievedMarks float NOT NULL,
+-- 	[Percentage] float NULL,
+-- 	Grade varchar(250) NULL,
+-- 	IsFail int NULL
+-- )
+
+-- select @IsSecondaryConsidered = IsSecondaryConsidered, 
+-- 	@FinalExamTypeId = FinalExamTypeId,
+-- 	@SecondaryExamTypeIds = SecondaryExamTypeIds,
+-- 	@FinalExamIds = FinalExamIds,
+-- 	@SecondaryExamIds = SecondaryExamIds,
+-- 	@SecondaryExamPreference = SecondaryExamPreference,
+-- 	@MonthAndYear = MonthAndYear,
+-- 	@AcademicYear = AcademicYear,
+-- 	@GradeSetId = GradeSetId,
+-- 	@SecondaryExamPercentage = ISNULL(SecondaryExamPercentage,0)
+-- from ResultConfig where Id = @ResultConfigId
+
+-- INSERT @finalExamMarks
+--   SELECT
+-- 	TableNo = 1,
+-- 	[StudentId],
+-- 	sd.FirstName + ' '+sd.LastName [StudentName],
+-- 	cd.[Name] [ClassName],
+-- 	secd.[Name] [SectionName],
+-- 	subd.[Name] [SubjectName],
+-- 	ROUND(TotalMarks * (100 - @SecondaryExamPercentage) / 100.0, 2) as [TotalMarks],
+-- 	ROUND(PassingMarks * (100 - @SecondaryExamPercentage) / 100.0, 2) as [PassingMarks],
+-- 	ROUND(AchievedMarks * (100 - @SecondaryExamPercentage) / 100.0, 2) as [AchievedMarks],
+-- 	TotalMarks as ActualTotalMarks,
+-- 	AchievedMarks as ActualAchievedMarks,
+-- 	ROUND(AchievedMarks * 100.0 / TotalMarks, 1) AS [SubPercentage],
+-- 	[Grade],
+-- 	1 as IsFinalExam,
+-- 	CASE WHEN [AchievedMarks] >= [PassingMarks] THEN 0 ELSE 1 END as IsFail
+--   FROM [ExamMark] em
+--   LEFT JOIN StudentDetails sd ON sd.Id = em.StudentId
+--   LEFT JOIN ClassDetails cd ON cd.Id = em.ClassId
+--   LEFT JOIN SectionDetails secd ON secd.Id = em.SectionId
+--   LEFT JOIN SubjectDetails subd ON subd.Id = em.SubjectId
+--   WHERE em.AchievedMarks is not NULL AND em.ExamId IN (SELECT * from dbo.Fn_SplitInts(@FinalExamIds, ',')) AND em.ClassId = @ClassId AND (em.SectionId IN (SELECT * from dbo.Fn_SplitInts(@SectionIds, ',')) OR @SectionIds = '0')
+  
+--   --select * from @finalExamMarks order by StudentId
+
+--  INSERT @secondaryExamMarks
+--   SELECT
+-- 	TableNo = 1,
+-- 	[StudentId],
+-- 	sd.FirstName + ' '+sd.LastName [StudentName],
+-- 	cd.[Name] [ClassName],
+-- 	secd.[Name] [SectionName],
+-- 	subd.[Name] [SubjectName],
+-- 	ROUND(TotalMarks * @SecondaryExamPercentage / 100.0, 2) as [TotalMarks],
+-- 	ROUND(PassingMarks * @SecondaryExamPercentage / 100.0, 2) as [PassingMarks],
+-- 	ROUND(AchievedMarks * @SecondaryExamPercentage / 100.0, 2) as [AchievedMarks],
+-- 	TotalMarks as ActualTotalMarks,
+-- 	AchievedMarks as ActualAchievedMarks,
+-- 	ROUND(AchievedMarks * 100.0 / TotalMarks, 2) AS [SubPercentage],
+-- 	[Grade],
+-- 	CASE WHEN [AchievedMarks] >= [PassingMarks] THEN 0 ELSE 1 END as IsFail
+--   FROM [ExamMark] em
+--   LEFT JOIN StudentDetails sd ON sd.Id = em.StudentId
+--   LEFT JOIN ClassDetails cd ON cd.Id = em.ClassId
+--   LEFT JOIN SectionDetails secd ON secd.Id = em.SectionId
+--   LEFT JOIN SubjectDetails subd ON subd.Id = em.SubjectId
+--   WHERE em.AchievedMarks is not NULL AND  em.ExamId IN (SELECT * from dbo.Fn_SplitInts(@SecondaryExamIds, ',')) AND em.ClassId = @ClassId AND (em.SectionId IN (SELECT * from dbo.Fn_SplitInts(@SectionIds, ',')) OR @SectionIds = '0')
+  
+-- -- select * from @secondaryExamMarks order by StudentId
+  
+-- Insert @finalExamMarks
+-- Select 
+-- 	MAX(TableNo),
+-- 	StudentId,StudentName,ClassName,SectionName,SubjectName,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN MAX(TotalMarks) ELSE SUM(TotalMarks) END as TotalMarks,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN MAX(PassingMarks) ELSE SUM(PassingMarks) END as PassingMarks,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN MAX(AchievedMarks) ELSE SUM(AchievedMarks) END as AchievedMarks,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN MAX(ActualTotalMarks) ELSE SUM(ActualTotalMarks) END as ActualTotalMarks,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN MAX(ActualAchievedMarks) ELSE SUM(ActualAchievedMarks) END as ActualAchievedMarks,
+-- 	CASE WHEN @SecondaryExamPreference = 'Highest' THEN ROUND(MAX(AchievedMarks) * 100.0 / MAX(TotalMarks), 2) ELSE ROUND(SUM(AchievedMarks) * 100.0 / SUM(TotalMarks), 2) END AS [SubPercentage],
+-- 	Grade = null,
+-- 	0 as IsFinalExam,
+-- 	MAX(IsFail) as IsFail
+-- from @secondaryExamMarks fem
+-- GROUP BY SubjectName,StudentId,StudentName,ClassName,SectionName
+
+-- Insert @finalResult
+-- Select 
+-- 	TableNo=2,
+-- 	StudentId,StudentName,ClassName,SectionName,
+-- 	SUM(TotalMarks) as TotalMarks,
+-- 	SUM(PassingMarks) as PassingMarks,
+-- 	SUM(AchievedMarks) as AchievedMarks,
+-- 	SUM(ActualTotalMarks) as ActualTotalMarks ,
+-- 	SUM(ActualAchievedMarks) as ActualAchievedMarks,
+-- 	ROUND(SUM(AchievedMarks) * 100.0 / SUM(TotalMarks), 2) AS [Percentage],
+-- 	MIN(Grade),
+-- 	MAX(IsFail) as IsFail
+-- from @finalExamMarks fem
+-- GROUP BY StudentId,StudentName,ClassName,SectionName
+
+	
+-- select TableNo,StudentId,StudentName,ClassName,TotalMarks,PassingMarks,SectionName,AchievedMarks,ActualTotalMarks,ActualAchievedMarks,[Percentage],IsFail,
+-- gr.Title  as [Grade] 
+-- from @finalResult as fr
+-- LEFT JOIN GradeRange as gr ON gr.GradeSetId = @GradeSetId AND fr.[Percentage] >= gr.StartMark AND fr.[Percentage] <= gr.EndMark
+-- select * from @finalExamMarks order by StudentId
+
+-- END

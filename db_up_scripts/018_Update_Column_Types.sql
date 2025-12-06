@@ -1,0 +1,5 @@
+ALTER TABLE [Exam] ALTER COLUMN [TotalMarks] [DECIMAL](10,2)
+ALTER TABLE [Exam] ALTER COLUMN [PassingMarks] [DECIMAL](10,2)
+ALTER TABLE [Exam] ALTER COLUMN [PassingMarks] [DECIMAL](10,2)
+ALTER TABLE [ExamMark] ALTER COLUMN [AchievedMarks] [DECIMAL](10,2)
+ALTER TABLE [ExamMarkSubjectMapping] ALTER COLUMN [AchievedMarks] [DECIMAL](10,2)

@@ -1,0 +1,2 @@
+-- INSERT [dbo].[Setting] ([EntityName], [EntityValue], [BranchId]) VALUES (N'StudentNonConsiderationPeriodForReportInDays', N'25', NULL)
+-- INSERT [dbo].[Setting] ([EntityName], [EntityValue], [BranchId]) VALUES (N'StudentNonConsiderationPeriodForReportInDays', N'25', 1)

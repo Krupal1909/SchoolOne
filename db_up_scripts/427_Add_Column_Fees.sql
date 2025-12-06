@@ -1,0 +1,8 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+-- Add Column ForRTEStudent in Fees
+
+ALTER TABLE [dbo].[Fees]
+ADD ForRTEStudent [bit] NOT NULL DEFAULT 0;

@@ -1,0 +1,7 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[OpinionPoll] ALTER COLUMN [StartDate] [date] NULL;
+ALTER TABLE [dbo].[OpinionPoll] ALTER COLUMN [EndDate] [date] NULL;
+

@@ -1,0 +1,5 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[Driver] ADD [IdCardNumber] [nvarchar](255) NULL;

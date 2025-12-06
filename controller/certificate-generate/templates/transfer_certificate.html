@@ -1,0 +1,865 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KNPIS Transfer Certificate</title>
+    <style>
+        @page {
+            /* size: ledger portrait; */
+            margin: 0 !important;
+            padding: 0 !important;
+        }
+
+        html,
+        body {
+            font-family: 'Times New Roman', serif;
+            width: 13.28in;
+            height: 12.53in;
+            margin: 0 !important;
+            padding: 0 !important;
+            margin: 20px;
+            font-size: 12px;
+            line-height: 1.4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            font-size: 12px;
+            line-height: 1.4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        } */
+
+        .certificate-container {
+            display: flex;
+            gap: 20px;
+            /* max-width: 1200px; */
+            /* margin: 15px 15px; */
+            width: 95%;
+            height: 95%;
+        }
+
+        .certificate {
+            border: 4px solid #fac700;
+            padding: 15px;
+            background: white;
+        }
+
+        .certificate.left {
+            flex: 1.3;
+            padding: 0 6px 0 6px;
+            /* Takes 1 part of 3 total parts (33.33%) */
+        }
+
+        .certificate.right {
+            flex: 2;
+            /* Takes 2 parts of 3 total parts (66.67%) */
+        }
+
+        .header1 {
+            display: flex;
+            align-items: center;
+            /* margin-bottom: 10px; */
+            height: 80px;
+        }
+
+        .header2 {
+            display: flex;
+            align-items: center;
+            margin-bottom: 10px;
+            height: 90px;
+        }
+
+        .logo {
+            /* width: 60px;
+            height: 60px; */
+            /* background: #FFD700; */
+            /* border: 2px solid #FFA500; */
+            /* border-radius: 50%; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+            font-weight: bold;
+            color: #333;
+        }
+
+        .school-info {
+            flex: 1;
+        }
+
+        .school-name1 {
+            font-size: 14px;
+            font-weight: bold;
+            color: #294a91;
+            margin: 0;
+            text-align: center;
+        }
+
+        .school-name {
+            font-size: 24px;
+            font-weight: bold;
+            color: #294a91;
+            margin: 0;
+            text-align: center;
+        }
+
+        .address-section-small {
+            font-size: 8px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 5px;
+            color: #294a91;
+        }
+
+        .school-details1 {
+            font-size: 8px;
+            text-align: center;
+            margin: 0;
+            color: #333;
+        }
+
+        .school-details {
+            font-size: 10px;
+            text-align: center;
+            margin: 0;
+            color: #333;
+        }
+
+        .affiliation-box {
+            border: 1px solid #333;
+            padding: 5px;
+            margin-left: 10px;
+            font-size: 9px;
+            text-align: center;
+            width: 145px;
+            height: 75px;
+        }
+
+        .affiliation-box1 {
+            border: 1px solid #333;
+            padding: 3px;
+            margin-left: 10px;
+            font-size: 7px;
+            text-align: center;
+            width: 110px;
+            height: 55px;
+        }
+
+        .title {
+            text-align: center;
+            font-size: 18px;
+            font-weight: bold;
+            color: #d32f2f;
+            margin: 5px 0 0 0;
+            text-decoration: underline;
+        }
+
+        .title1 {
+            text-align: center;
+            font-size: 12px;
+            font-weight: bold;
+            color: #d32f2f;
+            margin: 10px 0 0 0;
+            text-decoration: underline;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 12px;
+            margin-bottom: 8px;
+            font-weight: bold;
+        }
+
+        .subtitle1 {
+            text-align: center;
+            font-size: 9px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .form-section {
+            margin-bottom: 10px;
+        }
+
+        .form-row {
+            display: flex;
+            margin-bottom: 4.5px;
+            align-items: baseline;
+        }
+
+        .form-number {
+            width: 25px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+
+        .form-label1 {
+            /* min-width: 200px; */
+            margin-right: 10px;
+            font-size: 13px;
+            margin-bottom: 2px;
+        }
+
+        .form-number1 {
+            width: 20px;
+            /* margin-right: 5px; */
+            font-weight: bold;
+            font-size: 13px;
+        }
+
+        .form-label {
+            /* min-width: 200px; */
+            margin-right: 8px;
+            font-size: 14px;
+            margin-top: 2px;
+        }
+
+        .form-line1 {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            min-height: 16px;
+            font-size: 13px;
+        }
+
+        .form-line3 {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            min-height: 16px;
+            font-size: 13px;
+            width: 430px;
+        }
+
+        .form-line {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            min-height: 18px;
+            font-size: 14px;
+        }
+
+        .form-line2 {
+            flex: 1;
+            border-bottom: 1px solid #333;
+            min-height: 16px;
+            min-width: 90mm
+        }
+
+        .header-fields {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        .header-fields1 {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 3px;
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .header-field {
+            border-bottom: 1px dotted #333;
+            padding-bottom: 2px;
+            min-width: 150px;
+        }
+
+        .footer {
+            margin-top: 30px;
+            display: flex;
+            justify-content: space-between;
+            font-size: 10px;
+        }
+
+        .footer-section {
+            text-align: center;
+            flex: 1;
+        }
+
+        .footer-line1 {
+            /* border-bottom: 1px solid #333;
+            margin-bottom: 5px; */
+            height: 10px;
+        }
+
+        .footer-line1::before {
+            content: '';
+            display: block;
+            width: 90%;
+            height: 1px;
+            background-color: black;
+            margin: 25px auto 0 auto;
+        }
+
+        .footer-line {
+            /* border-bottom: 1px solid #333;
+            margin-bottom: 5px; */
+            height: 10px;
+        }
+
+        .footer-line::before {
+            content: '';
+            display: block;
+            width: 90%;
+            height: 1px;
+            background-color: black;
+            margin: 11px auto 0 auto;
+        }
+
+        .note {
+            font-size: 12px;
+            margin-top: 10px;
+        }
+
+        .note1 {
+            font-size: 9px;
+            margin-top: 25px;
+        }
+
+        .address-section {
+            font-size: 12px;
+            text-align: center;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #294a91;
+        }
+
+        .contact-info {
+            display: flex;
+            justify-content: space-between;
+            font-size: 9px;
+            margin-bottom: 10px;
+        }
+
+        .divider {
+            border-top: 2px solid #000;
+            /* margin: 5mm 0; */
+        }
+
+        .footer-text1 {
+            font-size: 10px;
+            font-weight: bold;
+        }
+
+        .footer-text {
+            font-size: 11px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="certificate-container">
+        <!-- Left Certificate - 4 columns width -->
+        <div class="certificate left">
+            <div class="header1">
+                <div class="logo" style="margin-left: 2px;">
+                    <img src="{{InstituteLogo}}" alt="" width="110px" height="40px">
+                </div>
+                <div class="school-info">
+                    <h1 class="school-name1">{{InstituteName}}</h1>
+                    <h1 class="school-details1">{{HeaderDetails}}</h1>
+                    <div class="school-details1">
+                        (School is under Independent Category)<br>
+                    </div>
+                </div>
+                <div class="affiliation-box1">
+                    AFFILIATION NO. : {{AffiliationNo}}<br>
+                    UDISE NO : {{UdiseCode}}<br>
+                    School Code : {{RegistrationNo}}<br>
+                    M. {{InstituteMobile}}<br>
+                    Email : {{InstituteEmail}}<br>
+                    <span style="color: #442281;">{{InstituteWebsite}}</span>
+                </div>
+            </div>
+
+            <div class="address-section-small">
+                <div class="divider"></div>
+                Address : {{InstituteAddress}}
+                <div class="divider"></div>
+            </div>
+            <div class="title1">TRANSFER CERTIFICATE</div>
+            <div class="subtitle1">{{Qualification}}</div>
+
+            <div class="header-fields1" style="margin-top: 5px;">
+                <div>Admission No.: {{AdmissionNo}}</div>
+                <div>Book No.: {{BookNo}}</div>
+            </div>
+            <div class="header-fields1" style="margin-bottom: 8px;">
+                <div>Date of Admission (In Figures): {{DateOfAdmission}}</div>
+                <div>S.R. No.: {{SerialNo}}</div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-row">
+                    <span class="form-number1">1.</span>
+                    <span class="form-label1">Name of the Pupil : </span>
+                    <div class="form-line1">{{StudentName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">2.</span>
+                    <span class="form-label1">Mother's Name : </span>
+                    <div class="form-line1">{{MotherName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">3.</span>
+                    <span class="form-label1">Father's Name : </span>
+                    <div class="form-line1">{{FatherName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">4.</span>
+                    <span class="form-label1">Standard in which Admitted : </span>
+                    <div class="form-line1">{{AdmittedClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">5.</span>
+                    <span class="form-label1">Gender : </span>
+                    <div class="form-line1">{{Gender}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">6.</span>
+                    <span class="form-label1">Nationality : </span>
+                    <div class="form-line1">{{Nationality}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">7.</span>
+                    <span class="form-label1">Whether the pupil belongs to Gen/SC/ST/OBC/EWS/Minority : </span>
+                    <div class="form-line1">{{CastCategory}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">8.</span>
+                    <span class="form-label1">Religion : </span>
+                    <div class="form-line1" style="width: 100px;">{{Religion}}</div>
+                    <span class="form-label1" style="margin-left: 20px;">Caste : </span>
+                    <div class="form-line1">{{Caste}}</div>
+                </div>
+
+                <!-- <div class="form-row">
+                    <span class="form-number1">9.</span>
+                    <span class="form-label1">Date of birth according to the Admission Register<br>(In Figures) :</span>
+                    <div class="form-line1" style="width: 100px;">{{BirthDate}}</div>
+                    <span style="margin-left: 20px;">(In Words) :</span>
+                    <div class="form-line1">{{BirthDateInWords}}</div>
+                </div> -->
+
+                <div class="form-row">
+                    <span class="form-number1">9.</span>
+                    <span class="form-label1">Date of birth according to the Admission Register <br>(In Figures) :
+                        <span class="form-line1" style="margin-left: 4px;">{{BirthDate}}</span>, (In Words): <span
+                            class="form-line1" style="margin-left: 4px;">{{BirthDateInWords}}</span></span>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">10.</span>
+                    <span class="form-label1">Place of Birth : </span>
+                    <div class="form-line1">{{PlaceOfBirth}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">11.</span>
+                    <span class="form-label1">Class In which the pupil last studied (In figures) : </span>
+                    <div class="form-line1">{{LastStudiedClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">12.</span>
+                    <span class="form-label1">Date of Leaving School : </span>
+                    <div class="form-line1">{{LeavingDate}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">13.</span>
+                    <span class="form-label1">Subject Offered : </span>
+                    <div class="form-line1">{{SubjectOffered}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">14.</span>
+                    <span class="form-label1">Whether the students has failed : </span>
+                    <div class="form-line1">{{ResultStatus}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">15.</span>
+                    <span class="form-label1">School/Board Annual examination last taken with result : </span>
+                    <div class="form-line1">{{LastExamDetails}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">16.</span>
+                    <span class="form-label1">Whether qualified for promotion to the next class : </span>
+                    <div class="form-line1">{{QualifyForNextClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">17.</span>
+                    <span class="form-label1" style="margin-left: 5px;">Whether the pupil was in receipt of any fee
+                        concession, if so the nature of such concession : <span
+                            class="form-line1" style="margin-left: 8px;">{{FeeConcession}}</span></span>
+                    <!-- <div class="form-line1">{{FeeConcession}}</div> -->
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">18.</span>
+                    <span class="form-label1">Whether the pupil has paid all dues to the School : </span>
+                    <div class="form-line1">{{DueFees}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">19.</span>
+                    <span class="form-label1" style="margin-right: 0px;">Whether the pupil is NCC Cadet/Boy Scout/Girl Guide (give details) :<div
+                            class="form-line3" style="margin-right: 0px;">{{StudentParticipation}}</div></span>
+                    <!-- <div class="form-line1">{{StudentParticipation}}</div> -->
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">20.</span>
+                    <span class="form-label1">Games played or extra curricular activities in which the pupil usually took part 
+                        <br>(mention achievement level therein) : <span
+                            class="form-line1" style="margin-left: 8px;">{{StudentAchievement}}</span></span>
+                    <!-- <div class="form-line1">{{StudentAchievement}}</div> -->
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">21.</span>
+                    <span class="form-label1">No. of school days the pupil attended : </span>
+                    <div class="form-line1" style="width: 80px;">{{AttendanceDays}}</div>
+                </div>
+                <div class="form-row">
+                    <span class="form-label1" style="margin-left: 20px;">during the academic year : </span>
+                    <span class="form-line1">{{AcademicYearDate}}</span>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">22.</span>
+                    <span class="form-label1">No. of meetings the School : </span>
+                    <div class="form-line1">{{NoOfMeetingSchool}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">23.</span>
+                    <span class="form-label1">Progress : </span>
+                    <div class="form-line1">{{Progress}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">24.</span>
+                    <span class="form-label1">General Conduct : </span>
+                    <div class="form-line1">{{Conduct}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">25.</span>
+                    <span class="form-label1">Pupil PEN ID : </span>
+                    <div class="form-line1">{{PENNumber}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">26.</span>
+                    <span class="form-label1">Pupil UID No. : </span>
+                    <div class="form-line1">{{UIDNumber}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">27.</span>
+                    <span class="form-label1">Pupil Apaar ID : </span>
+                    <div class="form-line1">{{ApaarId}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">28.</span>
+                    <span class="form-label1">Reason for Leaving the School : </span>
+                    <div class="form-line1">{{LeavingReason}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number1">29.</span>
+                    <span class="form-label1">Date of issue of certificate : </span>
+                    <div class="form-line1">{{GenerateDate}}</div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="footer-section">
+                    <div class="footer-line1"></div>
+                    <div class="footer-text1">Prepared by</div>
+                </div>
+                <div class="footer-section">
+                    <div class="footer-line1"></div>
+                    <div class="footer-text1">Checked by (Class Teacher)</div>
+                </div>
+                <div class="footer-section">
+                    <div class="footer-line1"></div>
+                    <div class="footer-text1">Sign of Principal with Official Seal</div>
+                </div>
+            </div>
+
+            <div class="note1">
+                Note: If this T.C. is issued by the officiating/incharge Principal, invariably countersigned by the
+                Manager/V.M.C.
+            </div>
+        </div>
+
+        <!-- Right Certificate - 8 columns width -->
+        <div class="certificate right">
+            <div class="header2">
+                <div class="logo">
+                    <img src="{{InstituteLogo}}" width="170px" height="60px" alt="">
+                </div>
+                <div class="school-info">
+                    <h1 class="school-name">{{InstituteName}}</h1>
+                    <h1 class="school-details">{{HeaderDetails}}</h1>
+                    <div class="school-details">
+                        (School is under Independent Category)
+                    </div>
+                </div>
+                <div class="affiliation-box">
+                    AFFILIATION NO. : {{AffiliationNo}}<br>
+                    UISE NO. : {{UdiseCode}}<br>
+                    School Code : {{RegistrationNo}}<br>
+                    M. {{InstituteMobile}}<br>
+                    Email : {{InstituteEmail}}<br>
+                    <span style="color: #442281;">{{InstituteWebsite}}</span>
+                </div>
+            </div>
+
+            <div class="address-section">
+                <div class="divider"></div>
+                Address : {{InstituteAddress}}
+                <div class="divider"></div>
+            </div>
+
+            <div class="title">TRANSFER CERTIFICATE</div>
+            <div class="subtitle">{{Qualification}}</div>
+
+            <div class="header-fields">
+                <div>Admission No.: {{AdmissionNo}}</div>
+                <div>Book No.: {{BookNo}}</div>
+            </div>
+            <div class="header-fields">
+                <div>Date of Admission (In Figures): {{DateOfAdmission}}</div>
+                <div>S.R No.: {{SerialNo}}</div>
+            </div>
+
+            <div class="form-section">
+                <div class="form-row">
+                    <span class="form-number">1.</span>
+                    <span class="form-label">Name of the Pupil :</span>
+                    <div class="form-line">{{StudentName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">2.</span>
+                    <span class="form-label">Mother's Name :</span>
+                    <div class="form-line">{{MotherName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">3.</span>
+                    <span class="form-label">Father's Name :</span>
+                    <div class="form-line">{{FatherName}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">4.</span>
+                    <span class="form-label">Standard in which Admitted :</span>
+                    <div class="form-line">{{AdmittedClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">5.</span>
+                    <span class="form-label">Gender :</span>
+                    <div class="form-line">{{Gender}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">6.</span>
+                    <span class="form-label">Nationality :</span>
+                    <div class="form-line">{{Nationality}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">7.</span>
+                    <span class="form-label">Whether the pupil belongs to Gen/SC/ST/OBC/EWS/Minority :</span>
+                    <div class="form-line">{{CastCategory}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">8.</span>
+                    <span class="form-label">Religion :</span>
+                    <div class="form-line" style="width: 100px;">{{Religion}}</div>
+                    <span class="form-label" style="margin-left: 20px;">Caste :</span>
+                    <div class="form-line">{{Caste}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">9.</span>
+                    <span class="form-label">Date of birth according to the Admission Register (In Figures) :</span>
+                    <div class="form-line">{{BirthDate}}</div>
+                </div>
+                <div class="form-row">
+                    <span class="form-label">(In Words) :</span>
+                    <div class="form-line">{{BirthDateInWords}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">10.</span>
+                    <span class="form-label">Place of Birth :</span>
+                    <div class="form-line">{{PlaceOfBirth}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">11.</span>
+                    <span class="form-label">Class In which the pupil last studied (In figures) :</span>
+                    <div class="form-line">{{LastStudiedClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">12.</span>
+                    <span class="form-label">Date of Leaving School :</span>
+                    <div class="form-line">{{LeavingDate}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">13.</span>
+                    <span class="form-label">Subject Offered :</span>
+                    <div class="form-line">{{SubjectOffered}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">14.</span>
+                    <span class="form-label">Whether the students has failed :</span>
+                    <div class="form-line">{{ResultStatus}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">15.</span>
+                    <span class="form-label">School/Board Annual examination last taken with result :</span>
+                    <div class="form-line">{{LastExamDetails}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">16.</span>
+                    <span class="form-label">Whether qualified for promotion to the next class :</span>
+                    <div class="form-line">{{QualifyForNextClass}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">17.</span>
+                    <span class="form-label">Whether the pupil was in receipt of any fee concession, if so the nature of
+                        such concession : </span><br>
+                    <!-- <div class="form-line">{{FeeConcession}}</div> -->
+                </div>
+
+                <div class="form-row">
+                    <div class="form-line" style="margin-left: 30px;">{{FeeConcession}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">18.</span>
+                    <span class="form-label">Whether the pupil has paid all dues to the School :</span>
+                    <div class="form-line">{{DueFees}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">19.</span>
+                    <span class="form-label">Whether the pupil is NCC Cadet/Boy Scout/Girl Guide (give details) :</span>
+                    <div class="form-line">{{StudentParticipation}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">20.</span>
+                    <span class="form-label">Games played or extra curricular activities in which the pupil usually took
+                        part (mention achievement level therein) :<span
+                            class="form-line" style="margin-left: 10px;">{{StudentAchievement}}</span></span>
+
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">21.</span>
+                    <span class="form-label">No. of school days the pupil attended :</span>
+                    <div class="form-line" style="width: 80px;">{{AttendanceDays}}</div>
+                    <span class="form-label" style="margin-left: 20px;">during the academic year :</span>
+                    <div class="form-line">{{AcademicYearDate}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">22.</span>
+                    <span class="form-label">No. of meetings the School :</span>
+                    <div class="form-line">{{NoOfMeetingSchool}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">23.</span>
+                    <span class="form-label">Progress :</span>
+                    <div class="form-line" style="width: 100px;">{{Progress}}</div>
+                    <span class="form-label" style="margin-left: 20px;"><b>24.</b> General Conduct :</span>
+                    <div class="form-line">{{Conduct}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">25.</span>
+                    <span class="form-label">Pupil PEN ID :</span>
+                    <div class="form-line" style="width: 150px;">{{PENNumber}}</div>
+                    <span class="form-label" style="margin-left: 20px;"><b>26.</b> Pupil UID No. :</span>
+                    <div class="form-line">{{UIDNumber}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">27.</span>
+                    <span class="form-label">Pupil Apaar ID :</span>
+                    <div class="form-line">{{ApaarId}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">28.</span>
+                    <span class="form-label">Reason for Leaving the School :</span>
+                    <div class="form-line">{{LeavingReason}}</div>
+                </div>
+
+                <div class="form-row">
+                    <span class="form-number">29.</span>
+                    <span class="form-label">Date of issuance of certificate :</span>
+                    <div class="form-line">{{GenerateDate}}</div>
+                </div>
+            </div>
+
+            <div class="footer">
+                <div class="footer-section">
+                    <div class="footer-line"></div>
+                    <div class="footer-text">Prepared by</div>
+                </div>
+                <div class="footer-section">
+                    <div class="footer-line"></div>
+                    <div class="footer-text">Checked by (Class Teacher)</div>
+                </div>
+                <div class="footer-section">
+                    <div class="footer-line"></div>
+                    <div class="footer-text">Sign of Principal with Official Seal</div>
+                </div>
+            </div>
+
+            <div class="note">
+                Note: If this T.C. is issued by the officiating/incharge Principal, invariably countersigned by the
+                Manager/V.M.C.
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,14 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+-- Add Column  in Institute
+
+ALTER TABLE [dbo].[Institute]
+ADD [EnableJodo] [bit] NOT NULL DEFAULT 0,
+[JodoBaseURL] NVARCHAR(MAX) NULL,
+[JodoAuthURL] NVARCHAR(MAX) NULL,
+[JodoAuthHeader] NVARCHAR(MAX) NULL,
+[JodoKey] NVARCHAR(MAX) NULL,
+[JodoSecret] NVARCHAR(MAX) NULL,
+[CollectorCode] NVARCHAR(MAX) NULL;

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+<metadata>
+        <id>$id$</id>
+        <version>1.0.0</version>
+        <authors>BmLabs</authors>
+        <title>Eduwity API</title>
+        <description>Eduwity API Project</description>
+        <owners>Beraimlabs</owners>
+        <requireLicenseAcceptance>false</requireLicenseAcceptance>
+        <copyright>Copyright 2020</copyright>
+        <tags>PowerShell Testing</tags>
+</metadata>
+       <files>
+  <file src="**\*.*"/>
+</files>
+</package>

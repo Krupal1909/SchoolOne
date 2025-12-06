@@ -1,0 +1,23 @@
+stages:
+  - deploy
+ 
+deploy-production:
+  image: ubuntu:latest
+  stage: deploy
+  tags:
+    - knpis-app
+  before_script:
+    - apt-get update && apt-get install -y sshpass
+  script:
+    - sshpass -p "$SERVER_PASSWORD" ssh -o StrictHostKeyChecking=no -o UserKnownHostsFile=/dev/null $SERVER_USER@$SERVER_IP "
+        cd /var/www/Eduwity/KNPIS/knpis-api.eduwity.com/eduwity-api-2.0 &&
+        sudo git reset --hard &&
+        sudo git pull &&
+        sudo npm i &&
+        sudo npm run db-up &&
+        sudo git reset --hard &&
+        sudo pm2 describe KNPIS-Prod || pm2 start app.js --name KNPIS-Prod &&
+        sudo pm2 restart KNPIS-Prod &
+      "
+  only:
+    - knpis

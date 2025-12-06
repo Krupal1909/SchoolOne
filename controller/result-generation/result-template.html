@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+
+        <!-- Bootstrap CSS -->
+        <link
+            rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+            integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="../styles.css" />
+        <style>
+            .table {
+                margin-bottom: 0rem;
+            }
+
+            table.table-bordered {
+                border: 1px solid black !important;
+            }
+
+            table.table-bordered > thead > tr > th {
+                border: 1px solid black !important;
+                background-color: #dfb37e !important;
+            }
+
+            table.table-bordered > tbody > tr > td {
+                border: 1px solid black !important;
+                background-color: bisque !important;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container pt-2">
+            <div class="border border-dark p-1">
+                <div class="border border-dark p-2" style="background: beige">
+                    <div class="row text-center">
+                        <div class="col-12">
+                            <img src="https://harward.vic.edu.au/wp-content/uploads/2016/11/hci-logo.png" style="width: 150px" />
+
+                            <h2>{{InstituteName}}</h2>
+                            <h6>{{InstituteAddress}}</h6>
+                            <h4>Grade Report</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="border border-dark border-top-0 border-bottom-0 p-2" style="padding-bottom: 2px !important; background: bisque">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Branch Name</th>
+                                <th scope="col">Academic Year</th>
+                                <th scope="col">Month And Year</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{BranchName}}</td>
+                                <td>{{AcademicYear}}</td>
+                                <td>{{MonthAndYear}}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="border border-dark border-top-0 border-bottom-0 p-2" style="padding-bottom: 2px !important; background: bisque">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Student's Name</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>{{StudentName}}</b></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="border border-dark border-top-0 border-bottom-0 p-2" style="padding-bottom: 2px !important; background: bisque">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Class</th>
+                                <th scope="col">Section</th>
+                                <th scope="col">Roll Number</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>{{ClassName}}</td>
+                                <td>{{SectionName}}</td>
+                                <td>{{StudentId}}</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="border border-dark border-top-0 border-bottom-0 p-2" style="padding-bottom: 2px !important; background: bisque">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Subject Name</th>
+                                <th scope="col">Total Marks</th>
+                                <th scope="col">Achieved Marks</th>
+                                <th scope="col">Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {{{SubjectWiseMarks}}}
+                            <!-- <tr>
+                            <td>GUJARATI</td>
+                            <td>100</td>
+                            <td>60</td>
+                            <td>BB</td>
+                        </tr> -->
+                            <tr>
+                                <td></td>
+                                <td><b>{{ActualTotalMarks}}</b></td>
+                                <td><b>{{ActualAchievedMarks}}</b></td>
+                                <td><b>{{Grade}}</b></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <div class="border border-dark border-top-0 p-2" style="background: bisque">
+                    <table class="table table-bordered text-center">
+                        <thead>
+                            <tr>
+                                <th scope="col">Final Percentage</th>
+                                <th scope="col">Final Grade</th>
+                                <th scope="col">Result</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><b>{{Percentage}}%</b></td>
+                                <td><b>{{Grade}}</b></td>
+                                <td><b>PASS</b></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <!-- <div class="border border-dark p-2" style="background: beige;">
+                <div class="row text-center">
+                    <div class="col-12">
+                        <h2>HARWARD INTERNATIONAL SCHOOL</h2>
+                        <h6>Tumkur Rd, near Agrawal Bhavan, Dhasnapura, Bengaluru, Karnataka </h6>
+                        <h4>Grade Report </h4>
+                    </div>
+                </div>
+            </div> -->
+            </div>
+        </div>
+
+        <!-- Optional JavaScript -->
+        <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+        <script
+            src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+            integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+            integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+            integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

@@ -1,0 +1,2 @@
+CREATE INDEX idx_FeesStudentMapping_StudentAcademicYearMappingId
+ON FeesStudentMapping (StudentAcademicYearMappingId);

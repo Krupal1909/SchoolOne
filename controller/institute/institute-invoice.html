@@ -1,0 +1,257 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Great+Vibes&display=swap" rel="stylesheet" />
+        <!-- Bootstrap CSS -->
+        <link
+            rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+            integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+            crossorigin="anonymous"
+        />
+        <style>
+            body {
+                margin: 0;
+                padding: 0;
+            }
+            .row {
+                line-height: 38px;
+            }
+
+            .card-profile {
+                margin-top: 30px;
+                text-align: center;
+            }
+
+            .card {
+                display: inline-block;
+                position: relative;
+                width: 100%;
+                margin-bottom: 30px;
+                border-radius: 6px;
+                color: rgba(0, 0, 0, 0.87);
+                background: white;
+                /* box-shadow: 0 2px 2px 0 rgb(0 0 0 / 14%), 0 3px 1px -2px rgb(0 0 0 / 20%), 0 1px 5px 0 rgb(0 0 0 / 12%); */
+            }
+
+            .card-profile .card-avatar,
+            .card-testimonial .card-avatar {
+                max-width: 130px;
+                max-height: 130px;
+                margin: -50px auto 0;
+                border-radius: 50%;
+                overflow: hidden;
+                box-shadow:
+                    0 16px 38px -12px rgb(0 0 0 / 56%),
+                    0 4px 25px 0px rgb(0 0 0 / 12%),
+                    0 8px 10px -5px rgb(0 0 0 / 20%);
+            }
+
+            .card img {
+                width: 100%;
+                height: auto;
+            }
+
+            .card .table {
+                padding: 15px 30px;
+            }
+
+            .table {
+                margin-bottom: 0px;
+            }
+
+            .card-caption {
+                margin-bottom: 0px;
+                font-weight: 700;
+                /* font-family: "Roboto Slab", "Times New Roman", serif; */
+            }
+
+            h4,
+            .h4 {
+                font-size: 1.3em;
+                line-height: 1.55em;
+            }
+
+            .card-caption,
+            .card-caption a {
+                color: #333;
+                text-decoration: none;
+            }
+
+            .section {
+                box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                -webkit-box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                -moz-box-shadow: 0px 0px 33px 2px rgba(0, 0, 0, 0.32);
+                margin-top: 50px;
+                margin-left: 25%;
+                background: #0056ac;
+                padding: 60px 0 30px 0;
+                width: 500px;
+                border-radius: 10px;
+            }
+
+            .category {
+                margin-bottom: 20px;
+            }
+
+            .label-1 {
+                line-height: 32px;
+                /* text-align: left; */
+                font-weight: 700;
+                /* float: left; */
+                /* padding-left: 75px; */
+                /* width: 150px; */
+            }
+
+            .label-2 {
+                overflow: none;
+            }
+
+            .detail {
+                font-size: 24px;
+                line-height: 40px;
+                letter-spacing: 2px;
+                text-align: justify;
+            }
+
+            .table td,
+            .table th {
+                padding: 2px;
+            }
+
+            .border {
+                border: 1px solid #494949 !important;
+            }
+
+            hr {
+                border-top: 1px solid #494949;
+            }
+
+            .table-bordered {
+                border: 1px solid #494949 !important;
+            }
+
+            .table-bordered td,
+            .table-bordered th {
+                border: 1px solid #494949 !important;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="container">
+            <div class="row">
+                <div class="col-12 mt-3 text-center">
+                    <img class="img-fluid w-50" src="https://res.cloudinary.com/dhvau577p/image/upload/v1630925015/logo_1_b75yif.png" />
+                </div>
+                <div class="col-12 mt-3">
+                    <h2>Eduwity Solutions Pvt Ltd</h2>
+                    <p class="text-muted" style="font-size: 22px">
+                        Titanium Square,<br />
+                        Thaltej, Ahmedabad, Gujarat 380054<br />
+                    </p>
+                    <h1 style="color: #2d3ca7"><b>Invoice</b></h1>
+                    <h4><b>Submitted on {{InstituteCreatedOn}}</b></h4>
+                </div>
+                <div class="col-4 mt-3">
+                    <h4><b>Invoice for</b></h4>
+                    <p class="text-muted" style="font-size: 22px">
+                        {{InstituteName}}<br />
+                        {{InstituteAddressLine1}}<br />
+                        {{InstituteContactNumber}}
+                    </p>
+                </div>
+                <div class="col-8 mt-3">
+                    <div class="row">
+                        <div class="col-6">
+                            <h4><b>Payable to</b></h4>
+                            <p class="text-muted" style="font-size: 22px">Eduwity Solutions Pvt Ltd</p>
+                        </div>
+                        <div class="col-6">
+                            <h4><b>Invoice #</b></h4>
+                            <p class="text-muted" style="font-size: 22px">{{InvoiceNo}}</p>
+                        </div>
+                        <div class="col-6">
+                            <h4><b>Project</b></h4>
+                            <p class="text-muted" style="font-size: 22px">Eduwity</p>
+                        </div>
+                        <div class="col-6">
+                            <h4><b>Due Date</b></h4>
+                            <p class="text-muted" style="font-size: 22px">{{InstituteCreatedOn}}</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr />
+            <table class="table table-striped" style="margin-top: 30px; font-size: 22px">
+                <thead>
+                    <tr>
+                        <th style="color: #2d3ca7" scope="col">#</th>
+                        <th style="color: #2d3ca7" scope="col">Description</th>
+                        <th style="color: #2d3ca7" scope="col" class="text-center">Qty</th>
+                        <th style="color: #2d3ca7" scope="col" class="text-right">Unit price</th>
+                        <th style="color: #2d3ca7" scope="col" class="text-right">Total price</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">1</th>
+                        <td>Eduwity</td>
+                        <td class="text-center">1</td>
+                        <td class="text-right">₹4,999.00</td>
+                        <td class="text-right">₹4,999.00</td>
+                    </tr>
+                </tbody>
+            </table>
+            <hr />
+            <div class="row" style="font-size: 22px">
+                <div class="col-6">Eduwity Solutions</div>
+                <div class="col-3 text-right" style="color: #2d3ca7">Sub total</div>
+                <div class="col-3 text-right">
+                    <b>₹4,999.00</b>
+                </div>
+                <div class="col-6">Axis Bank</div>
+                <div class="col-3 text-right" style="color: #2d3ca7">Discount</div>
+                <div class="col-3 text-right">
+                    <b>-₹0.00</b>
+                </div>
+                <div class="col-6">
+                    Account No :- 922020011052176<br />
+                    IFSC Code :-UTIB0001334
+                </div>
+                <div class="col-6 text-right">
+                    <h1>₹4,999.00</h1>
+                </div>
+            </div>
+            <div class="row mt-5">
+                <div class="col-12 text-center footer-font">
+                    Generated from <br />
+                    <img class="img-fluid" width="140" src="{{ProductLogo}}" />
+                </div>
+            </div>
+        </div>
+
+        <!-- Optional JavaScript -->
+        <!-- jQuery first, then Popper.js, then Bootstrap JS -->
+        <script
+            src="https://code.jquery.com/jquery-3.2.1.slim.min.js"
+            integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"
+            integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q"
+            crossorigin="anonymous"
+        ></script>
+        <script
+            src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"
+            integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

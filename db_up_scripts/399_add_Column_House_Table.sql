@@ -1,0 +1,8 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[House] ADD [BranchId] [int] NULL;
+
+ALTER TABLE [dbo].[House] WITH CHECK ADD CONSTRAINT [FK_House_Branch_BranchId] FOREIGN KEY([BranchId])
+REFERENCES [dbo].[Branch] ([Id]);

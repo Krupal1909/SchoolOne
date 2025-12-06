@@ -1,0 +1,7 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+--Add Column IsActive in User 
+ALTER TABLE [dbo].[User]
+ADD IsActive [bit] NOT NULL DEFAULT 1;

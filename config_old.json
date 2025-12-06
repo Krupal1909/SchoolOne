@@ -1,0 +1,48 @@
+{
+  "webUrl": "https://dev2.eduwity.com/",
+  "username": "prod",
+  "password": "Gy8b9S",
+  "database": "Eduwity_Dev_V2",
+  "host": "104.194.10.26",
+  "port": "1433",
+  "dialect": "mssql",
+  "logging": false,
+  "dialectOptions": {
+    "supportBigNumbers": true
+  },
+  "mongoUrl": "mongodb://prod:Gy8b9S@104.194.10.26:27017/admin?authSource=admin&replicaSet=rs0&directConnection=true",
+  "mongoDbName": "Eduwity_Dev_V2",
+  "mailServer": {
+    "transport": {
+      "host": "mail.privateemail.com",
+      "port": 465,
+      "auth": {
+        "user": "no-reply@teameduwity.com",
+        "pass": "NoReplyTeamEduwity@2024"
+      }
+    },
+    "from": "no-reply@teameduwity.com"
+  },
+  "apiRunPort": "10107",
+  "versionNumber": "0.0.1",
+  "docRootDir": "/var/www/Eduwity/dev-v2/Documents",
+  "virtualDirBaseUrl": "https://doc.dev2.eduwity.com/",
+  "import_frequency":200,
+  "superPassword":"$2b$04$4wdYHbiJl19E2MhoHcRoU.XiA6Sk8WmuYfyGtXWKR5fG3fTva3ouC",
+  "clientLogo": "https://res.cloudinary.com/dfrivdini/image/upload/v1724233090/Eduwity-Logo_rh7bsp.png",
+  "productLogo": "https://res.cloudinary.com/dfrivdini/image/upload/v1724233090/Eduwity-Logo_rh7bsp.png",
+  "aws_access_key_id": "AKIAXAQDHI2LSOMEA7EC",
+  "aws_secret_access_key":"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",
+  "aws_s3_bucket_name":"eduwity-documents",
+  "aws_s3_region":"ap-south-1",
+  "eduwityApiKey":"hIpqImIwtvTejWRriyQXJUsWvssdrKKBafHvpNjfWbRAecxxUK",
+  "eduwitySalesApiEndpoint":"http://localhost:13001/",
+  "whatsAppWebApiEndpoint":"https://api.whatsapp-web.eduwity.com/",
+  "RAZORPAY_API_KEY": "rzp_test_mnudeXtlTetJTR",
+  "RAZORPAY_API_KEY_SECRET": "w2ueiu9S81GUAVZuOlYWP28I",
+  "RAZORPAY_WEBHOOK_SECRET": "w03mnudeXXtlTetJTTRZuOlYWWP28I",
+  "RAZORPAY_MERCHANT_ID": "JyL1me1zHGtgQf",
+  "RAZORPAY_CURRENCY_INR": "INR",
+  "SignatureKey": "x-eduwity-signature"
+}
+ 

@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link href="https://fonts.googleapis.com/css2?family=Dancing+Script&family=Great+Vibes&display=swap" rel="stylesheet" />
+        <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet" />
+
+        <!-- Bootstrap CSS -->
+        <link
+            rel="stylesheet"
+            href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+            integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+            crossorigin="anonymous"
+        />
+        <style>
+            @page {
+                width: 580px;
+                height: 934px;
+                margin: 0 !important;
+                padding: 0 !important;
+            }
+
+            *{
+                padding: 0 !important;
+            }
+
+            html,
+            body {
+                font-family: 'Open Sans', sans-serif;
+                margin: 0 ;
+                padding: 0;
+                width: 100%;
+                height: 100%;
+            }
+
+            /* User Profile CSS */
+            .user_profile_img {
+                width: 255px;
+                height: 255px;
+                margin-top: 300px;
+            }
+
+            /* Text Details CSS */
+            .custom-text {
+                font-weight: 600;
+                margin-bottom: 0;
+                font-size: 25px;
+            }
+
+            .custom-text-detail {
+                font-weight: 600;
+                margin-bottom: 0;
+                font-size: 25px;
+                line-height: 35px;
+            }
+
+            /* Card CSS */
+
+            .card-background {
+                background-size: cover;
+                /* height: 940px !important;
+                width: 590px !important; */
+                background-color: aqua !important;
+            }
+
+            .card-background2 {
+                background-size: cover;
+                /* height: 934px !important;
+                width: 580px !important; */
+            }
+
+            /* Print CSS */
+            /* @media print {
+                .single_card:nth-child(10n) {
+                    page-break-after: always;
+                }
+            } */
+        </style>
+        <script type="text/javascript">
+            // window.onload = function () {
+            //     // Get the table element by its ID
+            //     var cardContainer = document.getElementById('card-container');
+            //     var singleCard = document.getElementById('single-card');
+
+            //     for (var i = 1; i < 100; i++) {
+            //         var newElem = singleCard.cloneNode(true);
+
+            //         // this sets a new id
+            //         newElem.setAttribute('id', `singleCard${i}`);
+
+            //         // there's no insertAfter, only insertBefore, which is why we found the before
+            //         cardContainer.appendChild(newElem);
+            //     }
+            // };
+        </script>
+    </head>
+
+    <body>
+        <div class="container-fluid">
+            <div class="m-auto justify-content" id="card-container">
+                <!-- Repeat the following card block to create cards -->
+                <!-- <div class="p-0 single_card" id="single-card" style="display: inline-block; margin-right: 5px">
+                <div class="card card-background border-dark" style="background-image: url('./card.jpg')">
+                    <div class="text-center mx-auto" style="max-width: 90%">
+                        <img class="img user_profile_img"
+                            src="https://t3.ftcdn.net/jpg/03/46/83/96/360_F_346839683_6nAPzbhpSkIpb8pmAwufkC7c5eD7wYws.jpg" />
+                        <p class="custom-text">
+                            <b>{{StudentName}}</b>
+                        </p>
+                        <p class="custom-text-detail">S/D/o {{FatherName}}</p>
+                        <p class="custom-text-detail">Class <b>{{ClassName}} {{SectionName}}</b></p>
+                        <p class="custom-text-detail">Roll No <b>{{ClassRollNo}}</b></p>
+                        <p class="custom-text-detail">
+                            Add. {{Address}}
+                        </p>
+                        <p class="custom-text-detail">Mob. {{ContactNumber}}</p>
+                    </div>
+                </div>
+            </div> -->
+                <!-- End of card block -->
+                {{{IdCardData}}}
+            </div>
+        </div>
+    </body>
+</html>

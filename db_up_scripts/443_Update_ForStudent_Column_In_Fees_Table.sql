@@ -1,0 +1,1 @@
+UPDATE [dbo].[Fees] SET [ForStudent] = 2 WHERE [ForNewStudent] = 1;

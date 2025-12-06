@@ -1,0 +1,13 @@
+{
+  "type": "service_account",
+  "project_id": "eduwity-push-notification",
+  "private_key_id": "d2ef65e5c2967b07afbfa244a3b2be807d1af2ef",
+  "private_key": "-----BEGIN PRIVATE KEY-----\nMIIEvQIBADANBgkqhkiG9w0BAQEFAASCBKcwggSjAgEAAoIBAQCuPUdDaPYhTWPq\nSNB0UREBBS8CwdAQ32n4gv4Ybxadkw7XZTBj4/VCeNkngKWcqV3U0VBLvhP5XCNG\nm+kQ46YzIcovrBhcdyiMfrbIbyg460NHev5Sguxz9WbFUplK3N5sDC31shDcHMUi\naht1UUJh9bO0/v5Q6v35GXtQNryss+9s8762DgoBkUestXH9VOiEIcWiR2nrbtU2\na4V6GCcvaN/3FSPBq6F/a3pMbFmMjlbPghmeuPfFFT9kEjbzz81eTaa8rdhE0GoN\nquCr5AnlZqVAy9R0RVGEVzKFQ61Kx2KuKOwWwuVTpH/SSJqktbj3+FZh1LRK4UK/\nUJ0d4Mo1AgMBAAECggEAL77F9OBhtb11uCDs0jrWnH91ot1GLSFzcfA/PaXPPi2q\nfvaQ/IZeUjE4XD1B5Hx6pFMZHDBBW+7WEcauZnzjMZa8RzTy1f+nAlzErIbdMD+z\nh3ZaE3Uh4yKnX0HjlKKSZmwt+eop+Y7+rBAEZzD1rk88R8gqGzVRk/1aD6B4MiCG\npvk0sDM9iAQRfSZ90EikmEnI0wcGJ/5QimXR+rDr0NAaaAme1+hl4f1SB0bbOlZt\nQ94Hd9MuqAPnAR21O0Q+NcZi0vcaAEa8/1IXq7o6f7bEK2j6VJuX/G4jTVkXdq63\neWNsUb+Tndf8iahVJSDHKu9KrEZgOFxklm1TAnDcvwKBgQDUMiy99K1xoEMGNQ5v\nh9JbPblTjNZ5zJt26nD7dSiYVEmzzAMDHq+19iNsR0WS6lnrW2pMlvJgo9gn6pU5\nAY4J89LIj6IRRleKbqaQ6++fNZ3GjQwTnaRJjMVc2tlxfhMnt0F34yoiXi8DEpzV\nXjTOepLYTKVkW8SW8LIPEEXLPwKBgQDSNToeG6JqMKFZPBD/J7Eq7/IKkORzks4z\nTOhAabh9k1AbbHOOOrgKUlxgCQ8a8x8fBUiyvStqtx2lCqUQsS7KR42514Q7uTtW\naHChAaLyGLg+N0HbJRq35VmS2FxSxI3+9psxf+JiRlrnO299GGdaNgdoSvuaG2TR\nHYBK0LPRiwKBgGGTEO/oazkssKVSEGlI03oRT/8TbCxl4bc05u86WIhzedCrp1bv\n7WyG2pMX0u5TxTVsu9ysLJgzv1nbjPLBvEbnT63aHnRDHE4Tw5QwaeeUCBEdGsiK\nXNlVWgvwtrxxdO12Xyx50Q4ssQGAtY2H3FB2HMBJvmP/rs6Zr8ctfGqRAoGASwq9\naKos3QPnVdffqXceBFoMakE3jRrHigDWmMglGI9SdbfNuOS1dtnYKGCTh+drIMPe\nJBDsQviEGLsoGkFmlsfcjI+noTqLOFmoe5H9/bddbriDRhyE4Ul7JLUgoFuS5YZb\n+NvSkYrUQOAy+NGRc9793fmGwIkvAIgrmInQ5+kCgYEAidtMw1RpLB5T3fpatQsd\nTP/g4M0yL9lqpFqPar5GUDjHlZW8pb4rb2eRzCWbYTYstFa/rlxYjSH7aOZv78pV\nwryZjMkJLq/fJS5nY62atiqrJonmABihZEeJvU/HqGzcckG33Blm2LsEyUYIeYZQ\n37ulCy/1W0Uhbk5fT/tCHOU=\n-----END PRIVATE KEY-----\n",
+  "client_email": "firebase-adminsdk-5i5dm@eduwity-push-notification.iam.gserviceaccount.com",
+  "client_id": "106495992552628713089",
+  "auth_uri": "https://accounts.google.com/o/oauth2/auth",
+  "token_uri": "https://oauth2.googleapis.com/token",
+  "auth_provider_x509_cert_url": "https://www.googleapis.com/oauth2/v1/certs",
+  "client_x509_cert_url": "https://www.googleapis.com/robot/v1/metadata/x509/firebase-adminsdk-5i5dm%40eduwity-push-notification.iam.gserviceaccount.com",
+  "universe_domain": "googleapis.com"
+}

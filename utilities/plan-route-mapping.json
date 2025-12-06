@@ -1,0 +1,437 @@
+[
+  {
+    "module": "Dashboard",
+    "routes": [
+      "getDashboard"
+    ]
+  },
+  {
+    "module": "Section",
+    "routes": [
+      "manageSection",
+      "bulkImportSection",
+      "bulkDeleteSection"
+    ]
+  },
+  {
+    "module": "Subject",
+    "routes": [
+      "manageSubject",
+      "bulkImportSubject",
+      "bulkDeleteSubject"
+    ]
+  },
+  {
+    "module": "Class",
+    "routes": [
+      "manageClass",
+      "bulkImportClass",
+      "bulkDeleteClass"
+    ]
+  },
+  {
+    "module": "Timetable",
+    "routes": []
+  },
+  {
+    "module": "Syllabus",
+    "routes": []
+  },
+  {
+    "module": "StudyMaterial",
+    "routes": [
+      "manageStudyMaterial",
+      "getAllStudyMaterial",
+      "getStudyMaterialById"
+    ]
+  },
+  {
+    "module": "Assignment",
+    "routes": [
+      "manageAssignmentType",
+      "bulkDeleteAssignmentType",
+      "getAllAssignmentType",
+      "getAssignmentTypeById",
+      "manageAssignment",
+      "getAllAssignment",
+      "getAssignmentById",
+      "uploadAssignment",
+      "getAllAssignmentHistory",
+      "reviewAssignment",
+      "getSubmissionsByAssignmentId",
+      "viewSubmission"
+    ]
+  },
+  {
+    "module": "Grade",
+    "routes": [
+      "createGradeSet",
+      "updateGradeSet",
+      "deleteGradeSet",
+      "createGradeRange",
+      "updateGradeRange",
+      "deleteGradeRange",
+      "getAllGradeRange"
+    ]
+  },
+  {
+    "module": "Exam",
+    "routes": [
+      "examList",
+      "getExamListForStudent",
+      "manageExam",
+      "updateExam",
+      "examBulkInsert",
+      "deleteExam",
+      "examQuestionList",
+      "importQuestions",
+      "getQuestionPaperForStudent",
+      "manageQuestion",
+      "submitExamPaper",
+      "getAllExamMark",
+      "getAnswerPaperToCheck",
+      "submitCheckedPaperByFaculty",
+      "getStudentsToInsertMark",
+      "insertMarkForOfflineExam"
+    ]
+  },
+  {
+    "module": "Result",
+    "routes": [
+      "manageResultConfiguration",
+      "getAllResultConfiguration",
+      "generateResult",
+      "downloadResult",
+      "getResultsForStudent",
+      "getAllResultHistory"
+    ]
+  },
+  {
+    "module": "Move Student",
+    "routes": [
+      "moveStudentToNextAcademicYear"
+    ]
+  },
+  {
+    "module": "Principal",
+    "routes": [
+      "managePrincipal",
+      "getAllPrincipal",
+      "getPrincipalById"
+    ]
+  },
+  {
+    "module": "Admin",
+    "routes": [
+      "manageAdmin",
+      "getAllAdmin",
+      "getAdminById",
+      "bulkImportAdmin",
+      "bulkDeleteAdmin"
+    ]
+  },
+  {
+    "module": "Faculty",
+    "routes": [
+      "manageFaculty",
+      "getAllFaculty",
+      "getFacultyById",
+      "bulkImportFaculty",
+      "bulkDeleteFaculty"
+    ]
+  },
+  {
+    "module": "Student",
+    "routes": [
+      "manageStudent",
+      "getAllStudent",
+      "getStudentById",
+      "bulkImportStudent",
+      "bulkDeleteStudent",
+      "bulkUpdateStudent"
+    ]
+  },
+  {
+    "module": "Agent",
+    "routes": [
+      "manageAgent",
+      "getAllAgent",
+      "getAgentById",
+      "bulkDeleteAgent"
+    ]
+  },
+  {
+    "module": "Driver",
+    "routes": [
+      "manageDriver",
+      "getAllDriver",
+      "getDriverById",
+      "bulkImportDriver",
+      "bulkDeleteDriver"
+    ]
+  },
+  {
+    "module": "Manual Attendance",
+    "routes": [
+      "getUsersForAttendance",
+      "getTimingSlotsForAttendance",
+      "insertAttendance",
+      "bulkDeleteAttendance",
+      "manageAttendance",
+      "getAllAttendance",
+      "getAttendanceById",
+      "getWeeklyAttendanceReport",
+      "downloadExcelAttendance"
+    ]
+  },
+  {
+    "module": "Beacon Attendance",
+    "routes": []
+  },
+  {
+    "module": "Leave Management",
+    "routes": []
+  },
+  {
+    "module": "Holiday",
+    "routes": [
+      "manageHoliday",
+      "updateHoliday",
+      "holidayBulkImport",
+      "deleteHoliday",
+      "holidayList"
+    ]
+  },
+  {
+    "module": "Function",
+    "routes": [
+      "functionListKendo",
+      "manageFunction",
+      "updateFunction",
+      "deleteFunction"
+    ]
+  },
+  {
+    "module": "Seminar & Workshop",
+    "routes": [
+      "manageEvent",
+      "updateEvent",
+      "deleteEvent",
+      "eventListKendo"
+    ]
+  },
+  {
+    "module": "Observation",
+    "routes": [
+      "observationListKendo",
+      "manageObservation",
+      "updateObservation",
+      "deleteObservation"
+    ]
+  },
+  {
+    "module": "PTM",
+    "routes": [
+      "managePtm",
+      "updatePtm",
+      "deletePtm",
+      "ptmList",
+      "ptmListForFaculty",
+      "ptmListByClassIdAndSectionId"
+    ]
+  },
+  {
+    "module": "Syllabus",
+    "routes": [
+      "manageSyllabus",
+      "updateSyllabusStatus",
+      "bulkDeleteSyllabus",
+      "bulkImportSyllabus",
+      "getAllSyllabus",
+      "getSyllabusById"
+    ]
+  },
+  {
+    "module": "Certificate Generation",
+    "routes": [
+      "getAllCertificate",
+      "generateCertificate",
+      "downloadCertificate"
+    ]
+  },
+  {
+    "module": "Library Management",
+    "routes": [
+      "manageBook",
+      "getAllBook",
+      "getBookById",
+      "bulkDeleteBook",
+      "manageBookPublication",
+      "getAllBookPublication",
+      "getBookPublicationById",
+      "bulkDeleteBookPublication",
+      "manageBookAuthor",
+      "getAllBookAuthor",
+      "getBookAuthorById",
+      "bulkDeleteBookAuthor",
+      "manageBookCategory",
+      "getAllBookCategory",
+      "getBookCategoryById",
+      "bulkDeleteBookCategory",
+      "manageBookTransaction",
+      "getAllBookTransaction",
+      "getAllBookTransactionByUser",
+      "getBookTransactionById",
+      "bulkDeleteBookTransaction",
+      "manageBookReview",
+      "getAllBookReview",
+      "getAllBookReviewByUser",
+      "getBookReviewById",
+      "bulkDeleteBookReview"
+    ]
+  },
+  {
+    "module": "Email",
+    "routes": []
+  },
+  {
+    "module": "Task Management",
+    "routes": []
+  },
+  {
+    "module": "Payroll",
+    "routes": []
+  },
+  {
+    "module": "Inventory Management",
+    "routes": [
+      "manageStoreCategory",
+      "manageStoreType",
+      "manageStore",
+      "getAllStoreCategory",
+      "getAllStoreType",
+      "manageItemCategory",
+      "manageItem",
+      "getAllItemCategory",
+      "getAllItem",
+      "manageSupplierType",
+      "manageSupplier",
+      "getAllSupplierType",
+      "getAllSupplier",
+      "manageItemRequest",
+      "getAllItemRequest",
+      "managePurchaseOrder",
+      "getAllPurchaseOrder",
+      "manageGRN",
+      "getAllGRN",
+      "manageBillingInvoice",
+      "getAllBillingInvoice",
+      "getStockReportData",
+      "getPOReportData",
+      "getItemRequestReportData"
+    ]
+  },
+  {
+    "module": "Id Cards",
+    "routes": [
+      "getAllIcard",
+      "generateIcard",
+      "downloadIcard",
+      "downloadIcardByUser"
+    ]
+  },
+  {
+    "module": "Notes",
+    "routes": [
+      "manageNotes",
+      "notesListByUser",
+      "noteById",
+      "notesStatusByUser"
+    ]
+  },
+  {
+    "module": "Complaints",
+    "routes": []
+  },
+  {
+    "module": "Fees",
+    "routes": []
+  },
+  {
+    "module": "Meetings",
+    "routes": []
+  },
+  {
+    "module": "Hostel",
+    "routes": []
+  },
+  {
+    "module": "Notice Board",
+    "routes": []
+  },
+  {
+    "module": "Daily Expenses",
+    "routes": []
+  },
+  {
+    "module": "Daily Income",
+    "routes": []
+  },
+  {
+    "module": "Visitor Logs",
+    "routes": []
+  },
+  {
+    "module": "Opinion Poll",
+    "routes": []
+  },
+  {
+    "module": "Feedback ",
+    "routes": []
+  },
+  {
+    "module": "Calendar",
+    "routes": [
+      "manageCalendar",
+      "calendarByUser",
+      "calendarById"
+    ]
+  },
+  {
+    "module": "Location",
+    "routes": [
+      "manageLocation",
+      "getAllLocation",
+      "getLocationById",
+      "bulkDeleteLocation",
+      "downloadExcelLocation"
+    ]
+  },
+  {
+    "module": "Board",
+    "routes": [
+      "manageBoard",
+      "getAllBoard",
+      "getBoardById",
+      "bulkDeleteBoard"
+    ]
+  },
+  {
+    "module": "School",
+    "routes": [
+      "manageSchool",
+      "getAllSchool",
+      "getSchoolById",
+      "bulkDeleteSchool"
+    ]
+  },
+  {
+    "module": "Class Room",
+    "routes": [
+      "manageClassRoom",
+      "getAllClassRoom",
+      "getClassRoomById",
+      "bulkDeleteClassRoom"
+    ]
+  }
+]

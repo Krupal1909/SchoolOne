@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bonafide Certificate</title>
+    <style>
+        @page {
+            size: A4;
+            margin: 0;
+        }
+        body {
+            font-family: "Times New Roman", serif;
+            line-height: 1.5;
+            margin: 0;
+            padding: 20mm;
+            width: 210mm;
+            height: 297mm;
+            box-sizing: border-box;
+        }
+        .header-container {
+            display: flex;
+            align-items: center;
+            /* margin-bottom: 15mm; */
+        }
+        .logo {
+            width: 30mm;
+            height: 30mm;
+            margin-right: 10mm;
+            margin-bottom: 15mm;
+            /* border: 1px solid #ccc; */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8pt;
+            color: #666;
+        }
+        .header-text {
+            flex: 1;
+            text-align: center;
+        }
+        .school-name {
+            font-size: 18pt;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        .address {
+            font-size: 12pt;
+            font-weight: bold;
+            margin-bottom: 2mm;
+        }
+        .affiliation {
+            font-size: 10pt;
+            margin-bottom: 10mm;
+        }
+        .reference-date {
+            display: flex;
+            justify-content: space-between;
+            font-size: 10pt;
+            margin-bottom: 10mm;
+        }
+        .divider {
+            border-top: 1px solid #000;
+            /* margin: 5mm 0; */
+            margin: -8mm 0;
+            margin-bottom: 5mm;
+        }
+        .certificate-title {
+            text-align: center;
+            font-size: 20pt;
+            font-weight: bold;
+            text-decoration: underline;
+            margin-bottom: 10mm;
+        }
+        .certificate-body {
+            font-size: 16pt;
+            text-align: justify;
+        }
+        .dashed-line {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 50mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line1 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 100mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line2 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 147mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+         .dashed-line3 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 166mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: start;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line4 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 87mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line5 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 97mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line6 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 62mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line7 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 133mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line8 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 115mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .dashed-line9 {
+            display: inline-block;
+            border-bottom: 1px solid #000;
+            min-width: 40mm;
+            height: 1em;
+            margin: 0 2px;
+            text-align: center;
+            padding-bottom: 4px;
+            /* vertical-align: middle; */
+        }
+        .short-dashed-line {
+            min-width: 30mm;
+        }
+        .signature-section {
+            margin-top: 20mm;
+            display: flex;
+            justify-content: space-between;
+        }
+        .signature {
+            width: 60mm;
+            text-align: center;
+        }
+        .signature-line {
+            border-top: 1px solid #000;
+            width: 60mm;
+            margin-top: 20mm;
+        }
+          .footer-section {
+            display: flex;
+            justify-content: space-between;
+            margin-top: 20mm;
+        }
+        .student-photo {
+            width: 45mm;
+            height: 45mm;
+            border: 1px solid #000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 8pt;
+        }
+        .principal {
+            text-align: right;
+            font-size: 12pt;
+        }
+        .principal-name {
+            font-weight: bold;
+            /* margin-top: 15mm; */
+        }
+    </style>
+</head>
+<body>
+    <div class="header-container">
+        <div class="logo">
+            <!-- [School Logo Here] -->
+             <img src="{{InstituteLogo}}" alt="School Logo" width="210px" height="50px">
+        </div>
+        <div class="header-text">
+            <div class="school-name">{{InstituteName}}</div>
+            <div class="address">{{InstituteAddress}}</div>
+            <div class="affiliation">(Affiliation No.: - {{AffiliationNo}} Dt. {{HeaderDate}})</div>
+        </div>
+    </div>
+
+    <div class="divider"></div>
+    
+    <div class="reference-date">
+        <div>Ref: - {{BonafideReference}}</div>
+        <div>Date: - <span class="short-dashed-line"><u>{{GenerateDate}}</u></span></div>
+    </div>
+    
+    <div class="certificate-title">BONAFIDE CERTIFICATE</div>
+    
+    <div class="certificate-body">
+        <p>This is to certify that <span class="dashed-line1">{{StudentName}}</span> {{Gender}} <span class="dashed-line2">{{FatherName}} {{LastName}}</span>, Address <span class="dashed-line3">{{StudentAddress}}</span></span> is a bonafide student as per school records. He/She is studying in <span class="dashed-line5">{{ClassName}} - ({{SectionName}})</span> (Academic Year <span class="short-dashed-line"><u>{{AcademicYearDate}}</u></span>). As per school record, his/her Date of Birth is <span class="dashed-line6">{{BirthDate}}</span>, (in words <span class="dashed-line7">{{BirthDateInWords}}</span>) and his/her GR No. is <span class="dashed-line">{{GRNumber}}</span>; Sub-Caste is <span class="dashed-line9">{{Caste}}</span> & Place of Birth is <span class="dashed-line">{{PlaceOfBirth}}</span>.</p>
+        
+        <p>This certificate is issued as per request of the student for the purpose of <span class="dashed-line">{{Remarks}}</span>.</p>
+    </div>
+
+    
+    <div class="footer-section">
+        <div class="student-photo">
+            Student Photo<br>(3.5cm × 3.5cm)
+        </div>
+        <div class="principal">
+            <div>Principal</div>
+            <div class="principal-name">{{InstituteName}}
+                <!-- <br>International School - Gota -->
+            </div>
+        </div>
+    </div>
+
+    <!-- <div class="signature-section">
+        <div class="signature">
+            <div>Class Teacher</div>
+            <div class="signature-line"></div>
+        </div>
+        <div class="signature">
+            <div>Principal</div>
+            <div class="signature-line"></div>
+        </div>
+    </div>
+
+    <div style="text-align: center; margin-top: 5mm; font-size: 10pt;">
+        (School Seal)
+    </div> -->
+</body>
+</html>

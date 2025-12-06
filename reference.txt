@@ -1,0 +1,17 @@
+Automatically generate models for SequelizeJS via the command line.
+https://github.com/sequelize/sequelize-auto
+https://sequelize.org/v5/manual/models-definition.html#configuration
+https://sequelize.org/v5/class/lib/sequelize.js~Sequelize.html#instance-constructor-constructor
+
+For Enum in Nodejs
+https://github.com/adrai/enum
+
+sequelize-auto -o "./models" -d Test -h localhost -u sa -p 1433 -x sa123 -e mssql -a .sequelize-auto.cfg.js
+set NODE_OPTIONS=--max_old_space_size=10096
+
+============================== Validate req.body Start ===================================
+https://www.npmjs.com/package/validatorjs
+============================== Validate req.body End ===================================
+
+==============================Notification======================================
+https://www.geekstrick.com/real-time-notification-with-socket-io-angular-10-and-nodejs/

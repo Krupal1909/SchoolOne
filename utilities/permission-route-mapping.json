@@ -1,0 +1,1043 @@
+[
+  {
+    "module": "Manage Dashboard",
+    "writeRoutes": [
+      "manageDashboardConfig"
+    ],
+    "readRoutes": [
+      "getDashboard",
+      "getDashboardConfig",
+      "getTotalFeesDashboard"
+    ]
+  },
+  {
+    "module": "Manage Admin",
+    "writeRoutes": [
+      "manageAdmin",
+      "bulkImportAdmin",
+      "bulkDeleteAdmin"
+    ],
+    "readRoutes": [
+      "getAdminById",
+      "getAllAdmin"
+    ]
+  },
+  {
+    "module": "Manage PTM",
+    "writeRoutes": [
+      "managePtm"
+    ],
+    "readRoutes": [
+      "getAllPtm",
+      "getPtmById"
+    ]
+  },
+  {
+    "module": "Manage Inquiry",
+    "writeRoutes": [
+      "manageAdmission",
+      "bulkDeleteInquiry",
+      "manageAdmissionFormConfig",
+      "manageOtherInquiry",
+      "bulkDeleteOtherInquiry"
+    ],
+    "readRoutes": [
+      "getAllAdmission",
+      "downloadExcelAdmissionInquiry",
+      "GetAllAdmissionForPrint",
+      "getNewFormNumber",
+      "getAdmissionById",
+      "getAdmissionPrintById",
+      "getAllAdmissionFormConfig",
+      "getAllOtherInquiry",
+      "downloadExcelOtherInquiry"
+    ]
+  },
+  {
+    "module": "Manage Complaint",
+    "writeRoutes": [
+      "manageComplaint",
+      "manageComplaintComment"
+    ],
+    "readRoutes": [
+      "getAllComplaintByUser",
+      "getAllComplaint",
+      "getComplaintById",
+      "getAllComplaintCommentByComplaintId",
+      "getComplaintCommentById"
+    ]
+  },
+  {
+    "module": "Manage Syllabus",
+    "writeRoutes": [
+      "manageSyllabus",
+      "updateSyllabusStatus",
+      "bulkDeleteSyllabus",
+      "bulkImportSyllabus"
+    ],
+    "readRoutes": [
+      "getAllSyllabus",
+      "getSyllabusById"
+    ]
+  },
+  {
+    "module": "Manage Exam Mark",
+    "writeRoutes": [
+      "updateExamMarkAttachment",
+      "getStudentsToInsertMark",
+      "insertMarkForOfflineExam",
+      "submitCheckedPaperByFaculty",
+      "getAnswerPaperToCheck"
+    ],
+    "readRoutes": [
+      "getAllExamMark",
+      "downloadExcelExamMark"
+    ]
+  },
+  {
+    "module": "Manage Faculty",
+    "writeRoutes": [
+      "manageFaculty",
+      "bulkImportFaculty",
+      "bulkDeleteFaculty"
+    ],
+    "readRoutes": [
+      "getFacultyById",
+      "getAllFaculty",
+      "downloadExcelFaculty"
+    ]
+  },
+  {
+    "module": "Manage Student",
+    "writeRoutes": [
+      "manageStudent",
+      "studentProfileUpdate",
+      "bulkImportStudent",
+      "bulkDeleteStudent",
+      "bulkUpdateStudent",
+      "manageStudentAttendance",
+      "moveStudentToNextAcademicYear",
+      "downloadExcelToUpdateStudent"
+    ],
+    "readRoutes": [
+      "getAllStudent",
+      "getStudentById-WIP",
+      "downloadStudentCasteWiseReport"
+    ]
+  },
+  {
+    "module": "Manage Academic Year",
+    "writeRoutes": [
+      "manageAcademicYear"
+    ],
+    "readRoutes": [
+      "getAcademicYearById"
+    ]
+  },
+  {
+    "module": "Manage Driver",
+    "writeRoutes": [
+      "manageDriver",
+      "bulkDeleteDriver",
+      "bulkImportDriver"
+    ],
+    "readRoutes": [
+      "getAllDriver",
+      "getDriverById"
+    ]
+  },
+  {
+    "module": "Manage Task",
+    "writeRoutes": [
+      "manageTaskType",
+      "manageTask"
+    ],
+    "readRoutes": [
+      "getAllTaskType",
+      "getTaskTypeById",
+      "getAllTaskByUser",
+      "getAllTask",
+      "getTaskById"
+    ]
+  },
+  {
+    "module": "Manage Subject",
+    "writeRoutes": [
+      "manageSubject",
+      "bulkImportSubject",
+      "bulkDeleteSubject"
+    ],
+    "readRoutes": [
+    ]
+  },
+  {
+    "module": "Manage Section",
+    "writeRoutes": [
+      "manageSection",
+      "bulkImportSection",
+      "bulkDeleteSection"
+    ],
+    "readRoutes": [
+      "getAllSection"
+    ]
+  },
+  {
+    "module": "Manage Notes",
+    "writeRoutes": [
+      "manageNotes"
+    ],
+    "readRoutes": [
+      "notesListByUser",
+      "noteById",
+      "notesStatusByUser"
+    ]
+  },
+  {
+    "module": "Apply Leave",
+    "writeRoutes": [
+      "manageLeave",
+      "manageLeaveType",
+      "bulkDeleteLeaveType"
+    ],
+    "readRoutes": [
+      "getAllLeaveType",
+      "getLeaveTypeById",
+      "getAllLeaveByUser",
+      "getAllLeave",
+      "getLeaveById"
+    ]
+  },
+  {
+    "module": "Manage Hostel",
+    "writeRoutes": [
+      "manageHostel",
+      "manageHostelRoom",
+      "hostelRoomBulkImport"
+    ],
+    "readRoutes": [
+      "hostelListKendo",
+      "hostelRoomListKendo",
+      "getNewRoomNumber"
+    ]
+  },
+  {
+    "module": "Manage Manual Attendance",
+    "writeRoutes": [
+      "getUsersForAttendance",
+      "getTimingSlotsForAttendance",
+      "insertAttendance",
+      "bulkDeleteAttendance",
+      "manageAttendance",
+      "newBeaconDataBulkCreate",
+      "manageBeaconGateway",
+      "downloadImageAttendanceWeeklyReport",
+      "downloadExcelAttendanceWeeklyReport",
+      "manageAttendanceStatus",
+      "bulkDeleteAttendanceStatus",
+      "createDefualtAttendanceStatus",
+      "manageAttendanceConfig"
+    ],
+    "readRoutes": [
+      "getAllAttendance",
+      "getAttendanceById",
+      "downloadExcelAttendance",
+      "beaconListKendo",
+      "getAllBeaconGateway",
+      "getAllAttendanceStatus",
+      "getAllAttendanceStatusName",
+      "getAttendanceStatusById",
+      "getAttendanceConfig"
+    ]
+  },
+  {
+    "module": "Manage Timing Set",
+    "writeRoutes": [
+      "manageTimingSet",
+      "manageTimingSlot"
+    ],
+    "readRoutes": [
+      "getAllTimingSet",
+      "getTimingSetById",
+      "getAllTimingSlotByTimingSet",
+      "getTimingSlotById"
+    ]
+  },
+  {
+    "module": "Manage Timetable",
+    "writeRoutes": [
+      "updateTimetable",
+      "createZoomLectureInTimetable",
+      "deleteZoomLectureInTimetable",
+      "manageTimingSetAllocation",
+      "manageClassRoomTimingSetAllocation"
+    ],
+    "readRoutes": [
+      "getTimetable",
+      "getTimingSetAllocationBySection",
+      "getTimingSetAllocationByClassRoom"
+    ]
+  },
+  {
+    "module": "Manage Holiday",
+    "writeRoutes": [
+      "manageHoliday",
+      "bulkDeleteHoliday"
+    ],
+    "readRoutes": [
+      "getHolidayById",
+      "getAllHoliday"
+    ]
+  },
+  {
+    "module": "Manage Exam",
+    "writeRoutes": [
+      "manageExam",
+      "bulkUpdateExamStatus",
+      "bulkDeleteExam",
+      "bulkImportExam",
+      "importQuestions",
+      "manageQuestion",
+      "getAnswerPaperToCheck",
+      "submitCheckedPaperByFaculty",
+      "getStudentsToInsertMark",
+      "insertMarkForOfflineExam",
+      "createDefualtExamType"
+    ],
+    "readRoutes": [
+      "getExamById",
+      "checkStudentEligibilityForExam",
+      "getAllExam",
+      "downloadImageExamSetReport",
+      "downloadExcelExamSetReport",
+      "examQuestionList",
+      "getAllExamMark",
+      "downloadExcelExam"
+    ]
+  },
+  {
+    "module": "Manage Class",
+    "writeRoutes": [
+      "manageClass",
+      "bulkImportClass",
+      "bulkDeleteClass"
+    ],
+    "readRoutes": [
+      "getClassById",
+      "getAllClass",
+      "getAllClassName",
+      "getAllClassNameList"
+    ]
+  },
+  {
+    "module": "Manage Book",
+    "writeRoutes": [
+      "manageBook",
+      "bulkDeleteBook",
+      "manageBookPublication",
+      "bulkDeleteBookPublication",
+      "manageBookAuthor",
+      "bulkDeleteBookAuthor",
+      "manageBookCategory",
+      "bulkDeleteBookCategory",
+      "manageBookReview",
+      "bulkDeleteBookReview"
+    ],
+    "readRoutes": [
+      "getAllBook",
+      "getBookById",
+      "getAllBookPublication",
+      "getBookPublicationById",
+      "getAllBookAuthor",
+      "getBookAuthorById",
+      "getAllBookCategory",
+      "getBookCategoryById",
+      "getAllBookReview",
+      "getBookReviewById",
+      "getAllBookReviewByUser"
+    ]
+  },
+  {
+    "module": "Issue Book",
+    "writeRoutes": [
+      "manageBookTransaction",
+      "bulkDeleteBookTransaction"
+    ],
+    "readRoutes": [
+      "getBookTransactionById",
+      "getAllBookTransaction",
+      "getAllBookTransactionByUser"
+    ]
+  },
+  {
+    "module": "Manage Agent",
+    "writeRoutes": [
+      "manageAgent",
+      "manageAgentCategory",
+      "bulkDeleteAgent"
+    ],
+    "readRoutes": [
+      "getAllAgent",
+      "getAgentById",
+      "getAllAgentCategory",
+      "getAgentCategoryById"
+    ]
+  },
+  {
+    "module": "Manage Meeting",
+    "writeRoutes": [
+      "manageMeeting",
+      "createZoomMeeting",
+      "updateZoomMeeting",
+      "deleteZoomMeeting",
+      "createMeeting",
+      "updateMeeting",
+      "deleteMeeting"
+    ],
+    "readRoutes": [
+      "meetingListKendo",
+      "meetingListKendoByUserId",
+      "meetingById"
+    ]
+  },
+  {
+    "module": "Manage Grade Set",
+    "writeRoutes": [
+      "createGradeSet",
+      "updateGradeSet",
+      "deleteGradeSet",
+      "createGradeRange",
+      "updateGradeRange",
+      "deleteGradeRange"
+    ],
+    "readRoutes": [
+      "getAllGradeSet",
+      "getAllGradeRange",
+      "getAllGradeSetByBranchId"
+
+    ]
+  },
+  {
+    "module": "Manage Fees",
+    "writeRoutes": [
+      "getAllFeesByStudent",
+      "manageFees",
+      "bulkAddPreviousFees"
+    ],
+    "readRoutes": [
+      "getStudentFeesById",
+      "getAllFees",
+      "getFeesById"
+    ]
+  },
+  {
+    "module": "Manage Discount",
+    "writeRoutes": [
+      "manageDiscount",
+      "bulkDeleteDiscount",
+      "assignDiscountToStudent",
+      "checkDiscountCouponCode"
+    ],
+    "readRoutes": [
+      "getAllDiscount",
+      "getDiscountById",
+      "getAllAssignedStudentToDiscount"
+    ]
+  },
+  {
+    "module": "Give Exam",
+    "writeRoutes": [
+      "checkStudentEligibilityForExam",
+      "getQuestionPaperForStudent",
+      "submitExamPaper"
+    ],
+    "readRoutes": [
+      "getAllExamForStudent"
+    ]
+  },
+  {
+    "module": "Generate Result",
+    "writeRoutes": [
+      "manageResultConfiguration",
+      "generateResult"
+    ],
+    "readRoutes": [
+      "getAllResultConfiguration",
+      "getResultConfigurationById"
+    ]
+  },
+  {
+    "module": "Download Result",
+    "readRoutes": [
+      "getResultsForStudent",
+      "getAllResultHistory",
+      "checkResultFileExistence"
+    ],
+    "writeRoutes": [
+      "downloadResult"
+    ]
+  },
+  {
+    "module": "Manage Assignment",
+    "readRoutes": [
+      "getAssignmentById",
+      "getAllAssignmentCategory",
+      "getAllAssignment",
+      "viewSubmission",
+      "getSubmissionsByAssignmentId",
+      "downloadExcelAssignment",
+      "downloadImageAssignmentReport",
+      "downloadExcelAssignmentReport",
+      "getAllAssignmentType",
+      "getAssignmentTypeById",
+      "getAllAssignmentHistory",
+      "downloadImageAssignmentWeeklyReport",
+      "downloadExcelAssignmentWeeklyReport"
+    
+    ],
+    "writeRoutes": [
+      "insertAssignmentCategories",
+      "deleteAssignmentCategories",
+      "manageAssignment",
+      "reviewAssignment",
+      "downloadAssignmentReport",
+      "getWeeklyAssignmentReport",
+      "bulkInsertAssignmentRemark",
+      "manageAssignmentType",
+      "bulkDeleteAssignmentType"
+    ]
+  },
+  {
+    "module": "Upload Assignment",
+    "readRoutes": [
+      "getAssignmentById",
+      "getAllAssignment"
+    ],
+    "writeRoutes": [
+      "uploadAssignment"
+    ]
+  },
+  {
+    "module": "Manage Visitor Log",
+    "readRoutes": [
+      "getAllVisitorLogs"
+    ],
+    "writeRoutes": [
+      "manageVisitorLogs"
+    ]
+  },
+  {
+    "module": "Manage User Document",
+    "readRoutes": [
+      "getAllUserDocumentType",
+      "getAllDocumentUser",
+      "getAllUserDocumentTypeName",
+      "getUserDocumentTypeById",
+      "getAllUserDocument",
+      "getUserDocumentById",
+      "getAllDocumentByUser"
+    ],
+    "writeRoutes": [
+      "manageUserDocumentType",
+      "manageUserDocument"
+    ]
+  },
+  {
+    "module": "Manage Store Category",
+    "writeRoutes": [
+      "manageStoreCategory"
+    ],
+    "readRoutes": [
+      "getAllStoreCategory"
+    ]
+  },
+  {
+    "module": "Manage Store Type",
+    "writeRoutes": [
+      "manageStoreType"
+    ],
+    "readRoutes": [
+      "getAllStoreType"
+    ]
+  },
+  {
+    "module": "Manage Store",
+    "writeRoutes": [
+    ],
+    "readRoutes": [
+    ]
+  },
+  {
+    "module": "Manage Store Item",
+    "writeRoutes": [
+      "manageItemCategory",
+      "manageItem"
+    ],
+    "readRoutes": [
+      "getAllItemCategory",
+      "getAllItem"
+    ]
+  },
+  {
+    "module": "Manage Supplier Type",
+    "writeRoutes": [
+      "manageSupplierType"
+    ],
+    "readRoutes": [
+      "getAllSupplierType"
+    ]
+  },
+  {
+    "module": "Manage Supplier",
+    "writeRoutes": [
+      "manageSupplier"
+    ],
+    "readRoutes": [
+      "getAllSupplier"
+    ]
+  },
+  {
+    "module": "Manage Item Request",
+    "writeRoutes": [
+      "manageItemRequest"
+    ],
+    "readRoutes": [
+      "getAllItemRequest"
+    ]
+  },
+  {
+    "module": "Manage Purchase Order",
+    "writeRoutes": [
+      "managePurchaseOrder"
+    ],
+    "readRoutes": [
+      "getAllPurchaseOrder"
+    ]
+  },
+  {
+    "module": "Manage GRN",
+    "writeRoutes": [
+      "manageGRN"
+    ],
+    "readRoutes": [
+      "getAllGRN"
+    ]
+  },
+  {
+    "module": "Manage Billing and Invoice",
+    "writeRoutes": [
+      "manageBillingInvoice"
+    ],
+    "readRoutes": [
+      "getAllBillingInvoice"
+    ]
+  },
+  {
+    "module": "Manage Calendar",
+    "writeRoutes": [
+      "manageCalendar"
+    ],
+    "readRoutes": [
+      "calendarByUser",
+      "calendarById",
+      "calendarCategoryByUser",
+      "calendarByCategory"
+    ]
+  },
+  {
+    "module": "Manage Study Material",
+    "writeRoutes": [
+      "manageStudyMaterial"
+    ],
+    "readRoutes": [
+      "getAllStudyMaterial",
+      "getStudyMaterialById"
+    ]
+  },
+  {
+    "module": "Manage Notice Board",
+    "writeRoutes": [
+      "manageNoticeBoard"
+    ],
+    "readRoutes": [
+      "getAllNoticeBoard",
+      "noticeBoardById"
+    ]
+  },
+  {
+    "module": "Generate Inventory Report",
+    "writeRoutes": [
+      "getStockReportData",
+      "getPOReportData",
+      "getItemRequestReportData"
+    ],
+    "readRoutes": []
+  },
+  {
+    "module": "Manage Fees Payment",
+    "writeRoutes": [
+      "approveFeesPayment",
+      "collectStudentFees",
+      "bulkCancelStudentFees",
+      "updateFeesInvoiceDate",
+      "downloadExcelToImportStudentFeesPayment",
+      "bulkUpdateStudentFeesPayment",
+      "updateFeesReceiptDate",
+      "downloadFeesPaymentReportPDF",
+      "downloadFeesPaymentReportExcel",
+      "downloadFeesReportStudentWisePDF",
+      "downloadFeesReportStudentWiseExcel",
+      "downloadFeesReportClassWisePDF",
+      "downloadFeesReportClassWiseExcel"
+      ,"manageBranchCronConfig"
+
+    ],
+    "readRoutes": [
+      "downloadExcelFeesReport",
+      "downloadFeesPaymentReport",
+      "sendDuePdcDateEmailToAdmin",
+      "downloadFeesPaymentInvoice",
+      "getFeesPaymentInvoiceData",
+      "downloadFeesChallanByStudent",
+      "bulkDeleteFeesReceipt",
+      "getAllFeesReceipt",
+      "downloadFeesReceipt",
+      "getFeesReceiptData",
+      "bulkCancelFeesReceipt",
+      "bulkRevertCancelFeesReceipt",
+      "downloadStudentFeesLedger",
+      "getBranchCronConfig"
+    ]
+  },
+  {
+    "module": "Manage Addition Deduction",
+    "writeRoutes": [
+      "manageAdditionDeduction",
+      "manageAdditionDeductionSet"
+    ],
+    "readRoutes": [
+      "getAllAdditionDeductionBySet",
+      "deleteAdditionDeduction",
+      "getAllAdditionDeductionSet"
+    ]
+  },
+  {
+    "module": "Download Payslip",
+    "writeRoutes": [
+      "getAllPayslip"
+    ],
+    "readRoutes": []
+  },
+  {
+    "module": "Generate Payslip",
+    "writeRoutes": [
+      "generatePayslip"
+    ],
+    "readRoutes": []
+  },
+  {
+    "module": "Manage Daily Expense",
+    "writeRoutes": [
+      "manageDailyExpense"
+    ],
+    "readRoutes": [
+      "getAllDailyExpense",
+      "getDailyExpenseById"
+    ]
+  },
+  {
+    "module": "Manage Daily Income",
+    "writeRoutes": [
+      "manageDailyIncome"
+    ],
+    "readRoutes": [
+      "getAllDailyIncome",
+      "getDailyIncomeById"
+    ]
+  },
+  {
+    "module": "Manage Feedback",
+    "writeRoutes": [
+      "manageFeedback-WIP"
+    ],
+    "readRoutes": [
+      "getAllFeedback-WIP",
+      "getFeedbackById-WIP",
+      "getAllUserFeedbackByFeedbackId-WIP"
+    ]
+  },
+  {
+    "module": "Generate ID Card",
+    "writeRoutes": [
+      "generateIdCard"
+    ],
+    "readRoutes": [
+      "getAllIdCard",
+      "downloadIdCard",
+      "downloadIdCardByUser"
+    ]
+  },
+  {
+    "module": "Generate Hall Ticket",
+    "writeRoutes": [
+      "generateHallTicket"
+    ],
+    "readRoutes": [
+      "getAllHallTicket",
+      "downloadHallTicket",
+      "downloadHallTicketByUser"
+    ]
+  },
+  {
+    "module": "Manage Opinion Poll",
+    "writeRoutes": [
+    ],
+    "readRoutes": [
+      "getAllOpinionPoll",
+      "getOpinionPollById"
+    ]
+  },
+  {
+    "module": "Manage Class Room",
+    "writeRoutes": [
+      "manageClassRoom",
+      "bulkDeleteClassRoom"
+    ],
+    "readRoutes": [
+      "getAllClassRoom",
+      "getClassRoomById",
+      "getAllClassRoomName"
+    ]
+  },
+  {
+    "module": "Manage General Setting",
+    "writeRoutes": [
+      "updateSetting"
+    ],
+    "readRoutes": [
+      "getAllSetting"
+    ]
+  },
+  {
+    "module": "Manage Notification Setting",
+    "writeRoutes": [
+      "updateNotificationConfiguration"
+    ],
+    "readRoutes": [
+      "getAllNotificationConfiguration"
+    ]
+  },
+  {
+    "module": "Manage Board",
+    "writeRoutes": [
+      "manageBoard",
+      "bulkDeleteBoard"
+    ],
+    "readRoutes": [
+      "getBoardById",
+      "getAllBoard"
+    ]
+  },
+  {
+    "module": "Manage School",
+    "writeRoutes": [
+      "manageSchool",
+      "bulkDeleteSchool"
+    ],
+    "readRoutes": [
+      "getSchoolById",
+      "getAllSchool"
+    ]
+  },
+  {
+    "module": "Manage Bank",
+    "writeRoutes": [
+      "manageBank",
+      "bulkDeleteBank"
+    ],
+    "readRoutes": [
+      "getBankById",
+      "getAllBank",
+      "getAllBankName"
+    ]
+  },
+  {
+    "module": "Manage Location",
+    "writeRoutes": [
+      "manageLocation",
+      "bulkDeleteLocation"
+    ],
+    "readRoutes": [
+      "getLocationById",
+      "getAllLocation",
+      "downloadExcelLocation"
+    ]
+  },
+  {
+    "module": "Manage Report History",
+    "writeRoutes": [],
+    "readRoutes": [
+      "getAllReport"
+    ]
+  },
+  {
+    "module": "Manage Report Card",
+    "writeRoutes": [
+      "createReportCardConfigStep1",
+      "getReportCardConfigStep1ById",
+      "createReportCardConfigStep2",
+      "getReportCardConfigStep2ById",
+      "createReportCardConfigStep3",
+      "getReportCardConfigStep3ById",
+      "manageReportCardConfigStep1",
+      "manageReportCardConfigStep2",
+      "manageReportCardConfigStep3",
+      "getReportCardConfigStep3"
+    ],
+    "readRoutes": [
+      "getAllReportCardConfig",
+      "getAllReportCardConfigExamTypes",
+      "generateReportCard",
+      "getAllReportCard",
+      "downloadReportCard"
+    ]
+  },
+  {
+    "module": "Manage Mail",
+    "writeRoutes": [
+      "sendEmail",
+      "manageEmail"     
+    ],
+    "readRoutes": [
+      "getAllInboxEmail",
+      "getAllOutboxEmail",
+      "getAllMarkedEmail",
+      "getAllStarredEmail",
+      "getEmailById"
+    ]
+  },
+  {
+    "module": "Manage Activity",
+    "writeRoutes": [
+      "manageActivityType",
+      "bulkDeleteActivityType",
+      "manageActivity",
+      "bulkDeleteActivity",
+      "manageActivityStatus",
+      "manageActivityDocument",
+      "manageActivityCompleted"
+    ],
+    "readRoutes": [
+      "getAllActivityType",
+      "getActivityTypeById",
+      "getActivityById",
+      "getAllActivity"
+    ]
+  },
+  {
+    "module": "Manage Bus",
+    "writeRoutes": [
+      "manageBus",
+      "bulkDeleteBus"
+    ],
+    "readRoutes": [
+      "getAllBus",
+      "getBusById",
+      "getAllBusName",
+      "downloadExcelBus"
+    ]
+  },
+  {
+    "module": "Manage Principal",
+    "writeRoutes": [
+      "managePrincipal",
+      "manageQualification"
+    ],
+    "readRoutes": [
+      "getAllPrincipal",
+      "getPrincipalById",
+      "getAllQualification",
+      "getQualificationById"
+    ]
+  },
+  {
+    "module": "Manage Transport Fees",
+    "writeRoutes": [
+      "bulkAddTransportFees",
+      "collectStudentTransportFees",
+      "bulkCancelStudentTransportFees",
+      "bulkCancelTransportFeesReceipt",
+      "bulkRevertCancelTransportFeesReceipt",
+      "ManageTransportFeesReceiptConfig",
+      "ManageTransporterSetting"
+    ],
+    "readRoutes": [
+      "getAllTransportFees",
+      "getAllTransportFeesByStudent",
+      "getAllTransportFeesReceipt",
+      "downloadTransportFeesReceipt",
+      "getTransportFeesReceiptData",
+      "GetAllTransportFeesReceiptConfig",
+      "GetTransportFeesReceiptConfigById",
+      "GetTransporterSetting"
+    ]
+  },
+  {
+    "module": "Manage Communication",
+    "writeRoutes": [
+     "scheduleWhatsAppMessages"
+    ],
+    "readRoutes": [
+    ]
+  },
+
+  {
+    "module": "Manage App Banner",
+    "writeRoutes": [
+      "manageAppBanner"
+    ],
+    "readRoutes": [
+      "getAllAppBanner"
+    ]
+  },
+
+  {
+    "module": "Manage Post",
+    "writeRoutes": [
+      "managePost",
+      "createPostComment",
+      "deletePostComment",
+      "managePostLikes",
+      "manageSavedPost"
+    ],
+    "readRoutes": [
+      "getAllPost",
+      "getPostById",
+      "getAllPostComment",
+      "getAllPostLikes"
+    ]
+  },
+  {
+    "module": "Manage Image Template",
+    "writeRoutes": [
+      "manageTemplateCategory",
+      "manageImageTemplate"
+    ],
+    "readRoutes": [
+      "getAllTemplateCategory",
+      "getAllTemplateCategoryName",
+      "getTemplateCategoryById",
+      "getAllImageTemplate",
+      "getImageTemplateById"
+    ]
+  },
+  {
+    "module": "Manage Post Comment",
+    "writeRoutes": [
+      "createPostComment",
+      "deletePostComment"
+    ],
+    "readRoutes": [
+      "getAllPostComment"
+    ]
+  }
+]

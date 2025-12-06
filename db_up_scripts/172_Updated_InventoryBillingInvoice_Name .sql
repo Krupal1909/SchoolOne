@@ -1,0 +1,5 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[InventoryBillingInvoice] ALTER COLUMN [Name] [nvarchar](250) NULL;

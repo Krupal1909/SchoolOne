@@ -1,0 +1,589 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <title>Report Card</title>
+        <meta name="author" content="harnishdesign.net" />
+
+        <!-- Web Fonts
+======================= -->
+
+        <!-- Stylesheet
+======================= -->
+        <link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+    </head>
+
+    <body class="custom-body">
+        <div class="bg-container" style="background-image: url('{{BackGroundImage}}');"></div>
+
+        <table class="report-container" style="width: 100%; border-collapse: collapse">
+            <thead class="report-header">
+                <tr>
+                    <td>
+                        <div class="header-space">&nbsp;</div>
+                    </td>
+                </tr>
+            </thead>
+
+            <tfoot class="report-footer">
+                <tr>
+                    <td>
+                        <div class="footer-space">&nbsp;</div>
+                    </td>
+                </tr>
+            </tfoot>
+
+            <tbody class="report-content">
+                <tr>
+                    <td  style="border: none !important">
+                        <div class="main p-4">
+                            <h4 class="text-center">REPORT CARD - {{AcademicYearTitle}}</h4>
+
+                            <!-- Student Info -->
+                            <div class="row mt-3 align-items-center">
+                                <div class="col-2">
+                                    <img
+                                        src="{{UserProfileImage}}"
+                                        class="img-fluid"
+                                        style="width: 150px; max-height: 150px; border-radius: 25px"
+                                    />
+                                </div>
+                                <div class="col-10">
+                                    <div class="row">
+                                        <div class="col-6" style="font-size: 16px">
+                                            <label>Student's Name:</label>
+                                            <span class="mark-text">{{StudentName}}</span><br />
+                                        </div>
+                                        <div class="col-4" style="font-size: 16px">
+                                            <label>Roll No:</label>
+                                            <span class="mark-text">{{RollNo}}</span><br />
+                                        </div>
+                                        <div class="col-2" style="font-size: 16px">
+                                            <label>Class:</label>
+                                            <span class="mark-text">{{ClassName}}</span><br />
+                                        </div>
+                                    </div>
+
+                                    <div class="row mt-2">
+                                        <div class="col-6" style="font-size: 16px">
+                                            <label>Date of Result:</label>
+                                            <span class="mark-text">{{DeclarationDate}}</span><br />
+                                        </div>
+                                        <div class="col-6" style="font-size: 16px">
+                                            <label>Date of Re-Opening:</label>
+                                            <span class="mark-text">{{ReopenDate}}</span><br />
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Report Card Tables -->
+                            {{{ReportCardTables}}}
+
+                            <!-- 8 Grade Scale -->
+                            <div class="row mt-3">
+                                <div class="col-12">
+                                    <div class="text-center pt-2">
+                                        <h5 class="mb-0">8 Point Grading Scale</h5>
+                                    </div>
+                                    {{{EightGradeScale}}}
+                                </div>
+                            </div>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+    </body>
+</html>
+<style>
+    /* my csss */
+    @page {
+        size: A4;
+        margin-block: 0px;
+        margin-inline: 0px;
+        height: 100%;
+    }
+
+    @media print {
+        header,
+        footer {
+            display: none !important; /* Remove fixed elements */
+        }
+
+        thead.report-header {
+            display: table-header-group !important;
+        }
+
+        tfoot.report-footer {
+            display: table-footer-group !important;
+        }
+
+        .report-container {
+            page-break-after: always;
+        }
+    }
+
+    /* Custom background container */
+    .bg-container {
+        position: fixed;
+        height: 100%;
+        width: 100%;
+        z-index: -1;
+        background-size: contain;
+        background-repeat: no-repeat;
+        background-position: center;
+    }
+
+    /* Remove page breaks between tables and content */
+    table.report-container {
+        border: none;
+        /* margin-bottom: 20px; */
+        page-break-after: always;
+    }
+
+    .custom-table,
+    .report-header th,
+    .report-header td,
+    .report-footer th,
+    .report-footer td,
+    .report-content-row,
+    .report-content-cell {
+        border: none !important;
+    }
+
+    table {
+        /* border: 2px solid red !important; */
+        width: 100%;
+    }
+
+    thead.report-header {
+        display: table-header-group;
+        margin-top: 51px;
+    }
+
+    tfoot.report-footer {
+        display: table-footer-group;
+        margin-bottom: 51px;
+    }
+
+    .custom-body {
+        width: 827px;
+        top: 0px;
+        bottom: 0px;
+    }
+
+    body {
+        content: '';
+        /* position: absolute; */
+        z-index: -1;
+        inset: 0;
+    }
+    .test table,
+    th,
+    td {
+        border: 1px solid black;
+        border-collapse: collapse;
+    }
+
+    /* .container-custom {
+        padding: 30px;
+    } */
+
+    /* body {
+        margin: 0;
+        padding: 0;
+        font-family: "Poppins", sans-serif;
+        font-size: 17px;
+        line-height: 22px;
+    } */
+
+    /*
+    body:before {
+        content: "";
+        position: absolute;
+        z-index: 9999;
+        inset: 0;
+        background-image:
+            url('./test123.jpg') ;
+            background-repeat: repeat-y;
+    } */
+
+    /* my css */
+
+    label {
+        margin-bottom: 0.3rem;
+    }
+
+    hr {
+        margin-top: 0.5rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .mark-text {
+        color: #0c2f54 !important;
+    }
+
+    .per-info-text {
+        font-size: 22px;
+        font-weight: 500;
+        width: 300px;
+        padding-bottom: 10px;
+    }
+
+    .footer-font {
+        font-size: 16px;
+        font-weight: 600;
+        color: grey;
+    }
+
+    .table td,
+    .table th {
+        vertical-align: middle;
+    }
+
+    header,
+    .header-space {
+        height: 160px;
+        font-weight: bold;
+        width: 100%;
+        padding: 10pt;
+        margin: 1pt 0;
+    }
+    footer,
+    .footer-space {
+        height: 160px;
+        font-weight: bold;
+        width: 100%;
+        padding: 10pt;
+        margin: 1pt 0;
+    }
+
+    header {
+        position: fixed;
+        top: 0;
+        /* border-bottom: 1px solid black; */
+    }
+
+    footer {
+        position: fixed;
+        bottom: 0;
+        /* border-top: 1px solid black; */
+    }
+
+    .removeBorderTable td {
+        border: 'none' !important;
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 100;
+        src: url(../fonts/pxiGyp8kv8JHgFVrLPTucHtF.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 200;
+        src: url(../fonts/pxiByp8kv8JHgFVrLFj_Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 300;
+        src: url(../fonts/pxiByp8kv8JHgFVrLDz8Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 400;
+        src: url(../fonts/pxiEyp8kv8JHgFVrJJfedw.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 500;
+        src: url(../fonts/pxiByp8kv8JHgFVrLGT9Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 600;
+        src: url(../fonts/pxiByp8kv8JHgFVrLEj6Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 700;
+        src: url(../fonts/pxiByp8kv8JHgFVrLCz7Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 800;
+        src: url(../fonts/pxiByp8kv8JHgFVrLDD4Z1xlEA.ttf) format('truetype');
+    }
+
+    @font-face {
+        font-family: 'Poppins';
+        font-style: normal;
+        font-weight: 900;
+        src: url(../fonts/pxiByp8kv8JHgFVrLBT5Z1xlEA.ttf) format('truetype');
+    }
+
+    form {
+        padding: 0;
+        margin: 0;
+        display: inline;
+    }
+
+    img {
+        vertical-align: inherit;
+    }
+
+    a,
+    a:focus {
+        color: #0071cc;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+    }
+
+    a:hover,
+    a:active {
+        color: #0c2f55;
+        text-decoration: none;
+        -webkit-transition: all 0.2s ease;
+        transition: all 0.2s ease;
+    }
+
+    a:focus,
+    a:active,
+    .btn.active.focus,
+    .btn.active:focus,
+    .btn.focus,
+    .btn:active.focus,
+    .btn:active:focus,
+    .btn:focus,
+    button:focus,
+    button:active {
+        outline: none;
+    }
+
+    p {
+        line-height: 1.9;
+    }
+
+    blockquote {
+        border-left: 5px solid #eee;
+        padding: 10px 20px;
+    }
+
+    h1,
+    h2,
+    h3,
+    h4,
+    h5,
+    h6 {
+        color: #0c2f54;
+        font-family: 'Poppins', sans-serif;
+    }
+
+    hr {
+        border-top: 1px solid black;
+    }
+
+    .card-body {
+        padding: 10px !important;
+    }
+
+    /* Border Radius */
+    .rounded-top-0 {
+        border-top-left-radius: 0px !important;
+        border-top-right-radius: 0px !important;
+    }
+
+    .rounded-bottom-0 {
+        border-bottom-left-radius: 0px !important;
+        border-bottom-right-radius: 0px !important;
+    }
+
+    .rounded-left-0 {
+        border-top-left-radius: 0px !important;
+        border-bottom-left-radius: 0px !important;
+    }
+
+    .rounded-right-0 {
+        border-top-right-radius: 0px !important;
+        border-bottom-right-radius: 0px !important;
+    }
+
+    /* Background light */
+    .bg-light {
+        background-color: #fff !important;
+    }
+
+    .bg-light-1 {
+        background-color: #f9f9fb !important;
+    }
+
+    .bg-light-2 {
+        background-color: #f8f8fa !important;
+    }
+
+    .bg-light-3 {
+        background-color: #f5f5f5 !important;
+    }
+
+    .bg-light-4 {
+        background-color: #eff0f2 !important;
+    }
+
+    .bg-light-5 {
+        background-color: #ececec !important;
+    }
+
+    /* =================================== */
+    /*  Layouts
+    /* =================================== */
+    .invoice-container {
+        margin: 15px auto;
+        /* padding: 70px; */
+        /* max-width: 1100px; */
+        background-color: #fff;
+        /* border: 1px solid #ccc; */
+        -moz-border-radius: 6px;
+        -webkit-border-radius: 6px;
+        -o-border-radius: 6px;
+        border-radius: 6px;
+    }
+
+    @media (max-width: 767px) {
+        .invoice-container {
+            /* padding: 35px 20px 70px 20px; */
+            margin-top: 0px;
+            border: none;
+            border-radius: 0px;
+        }
+    }
+
+    /* =================================== */
+    /*  Extras
+    /* =================================== */
+    .bg-primary,
+    .badge-primary {
+        background-color: #0071cc !important;
+    }
+
+    .bg-secondary {
+        background-color: #0c2f55 !important;
+    }
+
+    .text-secondary {
+        color: #0c2f55 !important;
+    }
+
+    .text-primary {
+        color: #0071cc !important;
+    }
+
+    .btn-link {
+        color: #0071cc;
+    }
+
+    .btn-link:hover {
+        color: #0e7fd9 !important;
+    }
+
+    .border-primary {
+        border-color: #0071cc !important;
+    }
+
+    .border-secondary {
+        border-color: #0c2f55 !important;
+    }
+
+    .btn-primary {
+        background-color: #0071cc;
+        border-color: #0071cc;
+    }
+
+    .btn-primary:hover {
+        background-color: #0e7fd9;
+        border-color: #0e7fd9;
+    }
+
+    .btn-secondary {
+        background-color: #0c2f55;
+        border-color: #0c2f55;
+    }
+
+    .btn-outline-primary {
+        color: #0071cc;
+        border-color: #0071cc;
+    }
+
+    .btn-outline-primary:hover {
+        background-color: #0071cc;
+        border-color: #0071cc;
+        color: #fff;
+    }
+
+    .btn-outline-secondary {
+        color: #0c2f55;
+        border-color: #0c2f55;
+    }
+
+    .btn-outline-secondary:hover {
+        background-color: #0c2f55;
+        border-color: #0c2f55;
+        color: #fff;
+    }
+
+    .progress-bar,
+    .nav-pills .nav-link.active,
+    .nav-pills .show > .nav-link {
+        background-color: #0071cc;
+    }
+
+    .page-item.active .page-link,
+    .custom-radio .custom-control-input:checked ~ .custom-control-label:before,
+    .custom-control-input:checked ~ .custom-control-label::before,
+    .custom-checkbox .custom-control-input:checked ~ .custom-control-label:before,
+    .custom-control-input:checked ~ .custom-control-label:before {
+        background-color: #0071cc;
+        border-color: #0071cc;
+    }
+
+    .list-group-item.active {
+        background-color: #0071cc;
+        border-color: #0071cc;
+    }
+
+    .page-link {
+        color: #0071cc;
+    }
+
+    .page-link:hover {
+        color: #0e7fd9;
+    }
+
+    /* Pagination */
+    .page-link {
+        border-color: #f4f4f4;
+        border-radius: 0.25rem;
+        margin: 0 0.3rem;
+    }
+
+    .page-item.disabled .page-link {
+        border-color: #f4f4f4;
+    }
+</style>

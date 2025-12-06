@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Document</title>
+
+        <style media="all" type="text/css">
+            @font-face {
+                font-family: 'WebFont-';
+                src: local(), url();
+            }
+
+            @page {
+                margin-left: -10px;
+                margin-right: -10px;
+            }
+
+            .payslip-content {
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 19px;
+                color: #000;
+                padding: 0px 15px;
+                margin: 2em 2em;
+                margin-top: 70px;
+            }
+
+            .payslip-content .payslip-header {
+                margin-bottom: 0.7em;
+                padding-left: 5px;
+            }
+
+            .payslip-content .emp-detail-section {
+                border-top: 1px solid #e3e3e3;
+                border-bottom: 1px solid #e3e3e3;
+                font-size: 19px;
+                padding: 12px 5px 15px;
+                margin-bottom: 5px;
+            }
+
+            .payslip-content .emp-detail-section td {
+                padding: 4px 3px 4px 0px;
+            }
+
+            .payslip-content .emp-detail-section .employee-net-pay {
+                text-align: center;
+                padding: 10px;
+                border: 1px solid #e3e3e3;
+            }
+
+            .payslip-content .payslip-table {
+                width: 100%;
+                margin-bottom: 1.2em;
+                table-layout: fixed;
+            }
+
+            .payslip-content .payslip-table.no-bottom-gap {
+                margin-bottom: 0;
+            }
+
+            .payslip-content .payslip-table thead th {
+                background: #f5f5f5;
+                padding: 8px 5px 5px 5px;
+            }
+
+            .payslip-content .payslip-table thead td.header-gap {
+                border-bottom: 0;
+                background: none;
+            }
+
+            .payslip-content .payslip-table td {
+                padding: 8px 5px 5px 5px;
+            }
+
+            .payslip-content .payslip-table td.splitup-column {
+                padding: 0;
+                vertical-align: top;
+            }
+
+            .payslip-content .text-muted {
+                color: #777;
+            }
+
+            .payslip-content .payslip-table .total-row td {
+                border-top: 1px solid #e3e3e3;
+                padding: 8px 5px;
+            }
+
+            .payslip-content .amount-field {
+                text-align: right;
+                padding-left: 5px;
+            }
+
+            .payslip-content .net-pay-band {
+                background: #e9f7e7;
+                margin: 0px -50px;
+                padding: 14px 42px 14px;
+                font-size: 23px;
+            }
+
+            .payslip-content .logo-content {
+                height: px;
+                width: px;
+            }
+
+            .payslip-content .font-small {
+                font-size: 19px;
+                color: #777;
+            }
+
+            .payslip-content .emp-summary-header {
+                padding-bottom: 10px;
+                font-weight: bold;
+            }
+
+            .payslip-content .net-pay-large {
+                margin-top: 5px;
+                margin-bottom: 7px;
+                color: #029c10;
+            }
+
+            .payslip-content .netpay-line {
+                color: #4ead5b;
+                font-weight: bolder;
+            }
+
+            .payslip-content .group {
+                margin-bottom: 25px;
+            }
+
+            .payslip-content .uppercase {
+                text-transform: uppercase;
+            }
+
+            .payslip-content h4 {
+                color: #333;
+                font-size: 30px;
+                line-height: 1em;
+                margin: 0px 0px 8px 0px;
+            }
+
+            .payslip-content h1 {
+                font-size: 2.6em;
+            }
+
+            .payslip-content .font-xs {
+                font-size: 15px;
+            }
+
+            .payslip-content p {
+                margin: 0px;
+            }
+
+            .text-center {
+                text-align: center;
+            }
+
+            .text-right {
+                text-align: right;
+            }
+
+            .image-style {
+                float: right;
+                height: auto;
+                width: 150px;
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="payslip-content">
+            <div class="payslip-header">
+                <table cellspacing="0" cellpadding="0" width="100%">
+                    <tbody>
+                        <tr>
+                            <td valign="middle" width="70%">
+                                <!-- <div class="image-style">
+								<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1763.79 499.14">
+									<defs>
+										<style>
+											.cls-1{fill:#00459a;}.cls-2{fill:#0096ed;}.cls-3{fill:#00459a;}
+										</style>
+									</defs>
+									<path class="cls-1" d="M568.76,255.86a11.42,11.42,0,0,1,11.34-11.34h97q35.67,0,52.61,20.52,9.42,11.34,9.42,28.93T723,324.69q22.9,12.29,22.9,38.17T727.6,402.17q-18.32,13.41-44.91,13.42H580.1a11.06,11.06,0,0,1-8-3.28,10.76,10.76,0,0,1-3.34-7.94Zm45,55.11h63.82q7.52,0,12-4.47T694.14,294q0-8.06-4.54-12.58t-12-4.54H613.74Zm0,72.41H682q9.18,0,14.08-5.49t4.89-15q0-9.54-4.89-15T682,342.34H613.74Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-1" d="M770.36,404.37V255.86a11.09,11.09,0,0,1,3.23-8,10.5,10.5,0,0,1,7.87-3.35h35.07q4.17,0,8.83,3.35a29.11,29.11,0,0,1,7.63,8l72,110.82V255.62a10.58,10.58,0,0,1,3.28-7.87,10.91,10.91,0,0,1,7.94-3.23h20.51A11.12,11.12,0,0,1,948,255.86V404.37a11.2,11.2,0,0,1-11.22,11.22h-39.6a17.19,17.19,0,0,1-9.54-3.28,25.83,25.83,0,0,1-7.76-7.94L813.91,302V404.37a11.22,11.22,0,0,1-11.22,11.22h-21a11,11,0,0,1-8-3.28A10.76,10.76,0,0,1,770.36,404.37Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-1" d="M1058,371.81c0-4.69,1.39-8.06,4.18-10.08a13.81,13.81,0,0,1,8.11-3h14.19q10.74,0,16.35,11.69T1126,382.07l41.75.83q21,0,21-13.72,0-10.38-25.64-16.34-11.46-2.74-25.29-5.43t-27.5-6.74a169.56,169.56,0,0,1-25.11-9.54A48.92,48.92,0,0,1,1066.62,316a37,37,0,0,1-7.1-22.61q0-24,17.06-36.92t58.69-12.94l30.3.72a79.91,79.91,0,0,1,44.08,12.58q19.62,12.58,19.62,31.43,0,7.05-4.17,10.14c-2.79,2.07-5.45,3.11-8,3.11h-14.19q-10.74,0-16.34-11.75t-25.17-11.75l-35.91-.72q-21,0-21,13.72,0,7.51,13.3,12.28a217.46,217.46,0,0,0,32.2,8.41q18.91,3.64,38,8.77t32.39,16.88q13.29,11.76,13.3,29.29,0,24-17.12,36.92t-58.63,12.94l-36.15-.71a80.18,80.18,0,0,1-44.13-12.59Q1058,390.66,1058,371.81Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-1" d="M1258,404.37V255.86a11.08,11.08,0,0,1,3.22-8,10.52,10.52,0,0,1,7.88-3.35h91q72.18,0,72.17,66.51t-72.17,66.5H1303v26.84a11.2,11.2,0,0,1-11.21,11.22h-22.43a11,11,0,0,1-8-3.28A10.72,10.72,0,0,1,1258,404.37Zm45-60.6h43.54q20.06,0,30.42-6.74t10.38-26q0-19.26-10.38-26t-30.42-6.74H1303Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-1" d="M1451.87,348V255.86a11.32,11.32,0,0,1,11.45-11.34h22.31a10.77,10.77,0,0,1,7.87,3.35,10.88,10.88,0,0,1,3.34,8v92.33q0,17.54,7.69,26.12t23.8,8.59h19.09q16.1,0,23.8-8.59t7.69-26.12V255.86a11,11,0,0,1,3.28-8,10.71,10.71,0,0,1,7.93-3.35h22.19a11.17,11.17,0,0,1,8.23,3.35,10.88,10.88,0,0,1,3.34,8V348q0,32.69-19.2,50.64t-56.07,18h-21.47q-37,0-56.13-18T1451.87,348Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-1" d="M1833.24,410.46q0,5.13-6.09,5.13h-28.63q-4.53,0-10-3.28a24.18,24.18,0,0,1-8.29-7.94L1760,372.64q-12.52-19.56-30.3-19.56h-29.1v51.29a11.2,11.2,0,0,1-11.22,11.22H1667a11,11,0,0,1-8-3.28,10.76,10.76,0,0,1-3.34-7.94V255.86a11.09,11.09,0,0,1,3.23-8,10.5,10.5,0,0,1,7.87-3.35h98.41q27.32,0,44.8,14.68t17.47,39.6q0,34.71-45,43.54a35.08,35.08,0,0,1,13.24,9q6.09,6.38,14,18.55l21.71,34.47A12.54,12.54,0,0,1,1833.24,410.46Zm-132.65-91.14h50.81a46.1,46.1,0,0,0,21.65-4.89q9.38-4.89,9.37-15.63t-9.37-15.63a46.1,46.1,0,0,0-21.65-4.89h-50.81Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-2" d="M449.61,197.8q-51.23-51.23-124.52-52a178.45,178.45,0,0,0-54.84,7.62V236a108.51,108.51,0,1,1-51.54,92.36V180.27a188.46,188.46,0,0,0-18.14,16q-51.21,51.23-50.29,124.06t52.46,124.36l29.82,29.82,2.59,2.6,40.14,40.13.58.58,19.43,19.43a45.83,45.83,0,0,0,64.83,0l90.71-90.71q51.24-51.22,50.61-124.36T449.61,197.8Z" transform="translate(-69.45 -51.52)" />
+									<path class="cls-3" d="M330.34,88.44l17.73,42.27a197.06,197.06,0,0,0-27.34-1.91,193.24,193.24,0,0,0-163.66,90.34L133.7,172.29l-17.58,2.21c8.58,11.55,14.88,27.92,3.74,42.09-10.6,13.49-15.52,21.89-17.68,26.09a9,9,0,0,1-4,14.76l-5.69,43-23.09-6.61,18.14-40a9.16,9.16,0,0,1,7.06-14.31c2.33-4.63,7.54-13.62,18.8-27.95,10.06-12.8,0-27.95-6.92-35.84l-31.09,3.91,45.64-36.92,86.37-69.92L317.7,58.86,376,51.52Z" transform="translate(-69.45 -51.52)" />
+									<circle class="cls-3" cx="256.39" cy="273.65" r="52.77" />
+								</svg>
+							</div> -->
+                                <h4><b>{{InstituteName}}</b></h4>
+                                <p class="font-small">{{InstituteAddress}}</p>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="emp-detail-section">
+                <table cellspacing="0" cellpadding="0" width="100%">
+                    <tbody>
+                        <tr>
+                            <td style="font-size: 23px"><b>Payslip for {{StartDate}} to {{EndDate}}</b></td>
+                        </tr>
+                        <tr>
+                            <td valign="top" style="padding-top: 10px" width="59%">
+                                <div class="emp-summary-header uppercase-bold"><b>Employee Pay Summary</b></div>
+                                <table cellspacing="0" cellpadding="0" width="96%">
+                                    <tbody>
+                                        <tr>
+                                            <td class="text-muted" width="35%">Employee Name</td>
+                                            <td width="65%">{{EmployeeName}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-muted">Designation</td>
+                                            <td>{{Designation}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-muted">Date of Joining</td>
+                                            <td>{{JoiningDate}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-muted">Pay Period</td>
+                                            <td>{{StartDate}} to {{EndDate}}</td>
+                                        </tr>
+                                        <tr>
+                                            <td class="text-muted">Pay Date</td>
+                                            <td>{{PayDate}}</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                            <td valign="center" width="40%">
+                                <div class="employee-net-pay">
+                                    <div class="text-muted">Employee Net Pay</div>
+                                    <h1 class="net-pay-large">₹{{NetPay}}</h1>
+                                </div>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div style="padding-top: 10px">
+                <table class="payslip-table no-bottom-gap">
+                    <tbody>
+                        <tr>
+                            <td class="splitup-column" width="47%">
+                                <table cellspacing="0" cellpadding="0" class="payslip-table">
+                                    <thead>
+                                        <tr>
+                                            <th width="43%" style="text-align: left"><b>Additions</b></th>
+                                            <th width="28%" class="amount-field"><b>Amount</b></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            {{{TotalAdditionData}}}
+                                            <!-- <td width="43%">Basic </td>
+										<td class="amount-field" width="28%">₹1,250.00</td> -->
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                            <td class="splitup-column" width="6%"></td>
+                            <td class="splitup-column" width="47%">
+                                <table cellspacing="0" cellpadding="0" class="payslip-table">
+                                    <thead>
+                                        <tr>
+                                            <th width="43%" style="text-align: left"><b>Deductions</b></th>
+                                            <th width="28%" class="amount-field"><b>Amount</b></th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            {{{TotalDeductionData}}}
+                                            <!-- <td width="43%">Tax </td>
+										<td class="amount-field" width="28%">₹2,500.00</td> -->
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+                <table cellspacing="0" cellpadding="0" class="payslip-table">
+                    <tbody>
+                        <tr>
+                            <td class="splitup-column" width="47%">
+                                <table cellspacing="0" cellpadding="0" class="payslip-table">
+                                    <tbody>
+                                        <tr class="total-row">
+                                            <td width="43%"><b>Gross Earnings</b></td>
+                                            <td width="28%" class="amount-field"><b>₹{{TotalAddition}}</b></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                            <td class="splitup-column" width="6%"></td>
+                            <td class="splitup-column" width="47%">
+                                <table cellspacing="0" cellpadding="0" class="payslip-table">
+                                    <tbody>
+                                        <tr class="total-row">
+                                            <td width="43%"><b>Total Deductions</b></td>
+                                            <td width="28%" class="amount-field"><b>₹{{TotalDeduction}}</b></td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div>
+                <div class="net-pay-band">
+                    <span class="netpay-line">| </span> <span>Total Net Payable</span>
+                    <span><b>₹{{NetPay}}</b></span>
+                </div>
+            </div>
+            <div style="padding-top: 15px" class="group">
+                <div class="text-muted font-xs">**Total Net Payable = Gross Earnings - Total Deductions</div>
+            </div>
+            <div style="padding-top: 15px" class="text-center text-muted">-- This is system generated payslip. --</div>
+        </div>
+    </body>
+</html>

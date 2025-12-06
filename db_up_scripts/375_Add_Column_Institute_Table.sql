@@ -1,0 +1,6 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[Institute] 
+ADD [Country] [nvarchar](255) NULL;

@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <title>School Leaving Certificate</title>
+        <style>
+        @import url('https://fonts.googleapis.com/css2?family=Manufacturing+Consent&display=swap');
+            @page {
+                size: A4;
+                margin: 0;
+            }
+            body {
+                font-family: 'Times New Roman', serif;
+                line-height: 1.5;
+                margin: 0;
+                padding: 5mm 15mm 15mm 15mm;
+                width: 210mm;
+                height: 297mm;
+                box-sizing: border-box;
+            }
+            .header-container {
+                display: flex;
+                align-items: center;
+            }
+            .logo {
+                width: 30mm;
+                height: 30mm;
+                /* margin-right: 10mm; */
+                margin-left: 10mm;
+                /* margin-bottom: 15mm; */
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            .header-text {
+                flex: 1;
+                text-align: center;
+                margin-left: 30px;
+            }
+            .notice {
+                text-align: center;
+                font-size: 11pt;
+                font-weight: bold;
+                margin-bottom: 2mm;
+            }
+            .school-name {
+                font-size: 18pt;
+                font-weight: bold;
+                text-transform: uppercase;
+            }
+            .address {
+                font-size: 12pt;
+                font-weight: bold;
+                /* margin-bottom: 5mm; */
+            }
+            .affiliation {
+                font-size: 10pt;
+                /* margin-bottom: 10mm; */
+            }
+            .divider {
+                border-top: 1px solid #000;
+                /* margin: 5mm 0; */
+            }
+            .divider2 {
+                border-top: 1px solid #000;
+                margin-bottom: 5mm;
+            }
+            .reference-date,
+            .gr-serial {
+                display: flex;
+                justify-content: space-between;
+                font-size: 12pt;
+                margin-bottom: 5mm;
+            }
+            .certificate-title {
+                font-family: "Manufacturing Consent", system-ui;
+                text-align: center;
+                font-size: 30pt;
+            }
+            .row {
+                display: flex;
+                font-size: 14pt;
+                margin-bottom: 2mm;
+            }
+            .row-number {
+                width: 12mm;
+            }
+            .row-label {
+                width: 65mm;
+            }
+            .row-separator {
+                width: 6mm;
+            }
+            .row-value {
+                border-bottom: 1px solid #000;
+                flex: 1;
+                height: 1em;
+                padding-bottom: 4px;
+            }
+            .row-value2 {
+                border-bottom: 1px solid #000;
+                flex: 1;
+                padding-bottom: -2px;
+            }
+            .row-indent {
+                margin-left: 12mm;
+                display: flex;
+                font-size: 14pt;
+                margin-bottom: 2mm;
+            }
+            .dob-fields {
+                display: flex;
+                flex-direction: column;
+                gap: 4mm;
+                flex: 1;
+            }
+            .confirmation {
+                font-size: 12pt;
+                text-align: center;
+                border-top: 1px solid #000;
+                border-bottom: 1px solid #000;
+                padding: 1mm 0;
+                margin-top: 8mm;
+                margin-bottom: 10mm;
+            }
+
+            .signature-block {
+                text-align: center;
+                font-weight: bold;
+                width: 25%;
+                position: relative;
+            }
+
+            .signature-block::before {
+                content: '';
+                display: block;
+                width: 80%;
+                height: 2px;
+                background-color: black;
+                margin: 0 auto 3mm auto;
+            }
+
+            .footer {
+                margin-top: 20mm;
+                display: flex;
+                justify-content: space-between;
+                font-size: 12pt;
+            }
+        </style>
+    </head>
+    <body>
+        <!-- Top Notice -->
+        <div class="notice">
+            No change in any entry is to be made any except by the authority issuing the certificate. <br />
+            The infringements of the rule will be punished and rusticated.
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Header -->
+        <div class="header-container">
+            <div class="logo">
+                <img src="{{InstituteLogo}}" alt="School Logo" width="210px" height="50px" />
+            </div>
+            <div class="header-text">
+                <div class="school-name">{{InstituteName}}</div>
+                <div class="address">{{InstituteAddress}}</div>
+                <div class="affiliation"> Regd. No. {{RegistrationNo}}, Dt.{{HeaderDate}}</div>
+                <div class="affiliation"> {{UdiseCode}} {{Index}}</div>
+            </div>
+        </div>
+
+        <div class="divider"></div>
+
+        <!-- Title -->
+        <div class="certificate-title">School Leaving Certificate</div>
+
+        <div class="divider2"></div>
+
+        <div class="gr-serial">
+            <div>G.R. No.: <u>{{GRNumber}}</u></div>
+            <div>Serial No.: <u>{{SerialNo}}</u></div>
+        </div>
+
+        <!-- Rows -->
+        <div class="row">
+            <div class="row-number">1.</div>
+            <div class="row-label">Name of the pupil in full</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{StudentName}}</div>
+        </div>
+        <div class="row-indent">
+            <div class="row-label">Mother’s Name</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{MotherName}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">2.</div>
+            <div class="row-label">Religion and Caste</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{ReligionwithCast}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">3.</div>
+            <div class="row-label">Place of Birth</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{PlaceOfBirth}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">4.</div>
+            <div class="row-label">Date of Birth, month and year<br />(in figure and words)</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{BirthDate}} ({{BirthDateInWords}})<div class="row-value2"></div></div>
+        </div>
+        <div class="row">
+            <div class="row-number">5.</div>
+            <div class="row-label">Last School attended</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{PreviousSchoolName}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">6.</div>
+            <div class="row-label">Date of Admission & Std.</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{DateOfAdmission}} ({{ClassName}})</div>
+        </div>
+        <div class="row">
+            <div class="row-number">7.</div>
+            <div class="row-label">Progress</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{Progress}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">8.</div>
+            <div class="row-label">Conduct</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{Conduct}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">9.</div>
+            <div class="row-label">Date of leaving the school</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{LeavingDate}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">10.</div>
+            <div class="row-label">Std. in which studying and since when</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{StdSinceWhen}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">11.</div>
+            <div class="row-label"> Reason for leaving the school</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{LeavingReason}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">12.</div>
+            <div class="row-label">No. of days attendance</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{AttendanceDays}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">13.</div>
+            <div class="row-label">UID No.</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{UIDNumber}}</div>
+        </div>
+        <div class="row">
+            <div class="row-number">14.</div>
+            <div class="row-label">Remarks</div>
+            <div class="row-separator">:-</div>
+            <div class="row-value">{{Remarks}}</div>
+        </div>
+
+        <!-- Confirmation -->
+        <div class="confirmation">Certified that the above information is in accordance with the school general register.</div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <div class="signature-block">Date</div>
+            <div class="signature-block">Class Teacher</div>
+            <div class="signature-block">Clerk</div>
+            <div class="signature-block">Principal</div>
+        </div>
+    </body>
+</html>

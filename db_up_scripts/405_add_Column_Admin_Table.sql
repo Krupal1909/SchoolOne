@@ -1,0 +1,5 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+ALTER TABLE [dbo].[Admin] ADD [IdCardNumber] [nvarchar](255) NULL;

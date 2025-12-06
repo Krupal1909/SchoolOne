@@ -1,0 +1,1 @@
+INSERT INTO  [dbo].[RazorPayCredentials] ([APIKey], [APISecret],[WebhookSecret],[MerchantId],[IsDefault]) VALUES ('rzp_test_mnudeXtlTetJTR', 'w2ueiu9S81GUAVZuOlYWP28I','w03mnudeXXtlTetJTTRZuOlYWWP28I','JyL1me1zHGtgQf',1)

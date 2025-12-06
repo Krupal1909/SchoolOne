@@ -1,0 +1,347 @@
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+        <style>
+            body,
+            html {
+                margin: 0;
+                padding: 0;
+            }
+
+            body {
+                color: #000;
+                display: table;
+                font-family: Georgia, serif;
+                font-size: 18px;
+                text-align: center;
+            }
+
+            .container {
+                width: 750px;
+                height: 563px;
+                display: table-cell;
+                vertical-align: middle;
+            }
+
+            .institute-logo {
+                margin: 36px 50px 12px 50px;
+            }
+
+            .marquee {
+                color: rgb(0, 0, 0);
+                font-size: 33px;
+                margin: 0px 50px -5px 55px;
+                font-family: 'Cinzel Decorative', cursive;
+            }
+
+            .assignment {
+                font-family: 'Roboto', sans-serif;
+                text-transform: uppercase;
+                font-size: 12px;
+                font-weight: 600;
+            }
+
+            .reason {
+                margin-bottom: -22px;
+                font-family: 'Roboto', sans-serif;
+                font-size: 12px;
+                text-transform: uppercase;
+                font-weight: 600;
+            }
+
+            .person {
+                font-size: 40px;
+                font-family: 'Parisienne', cursive;
+                margin: 20px auto;
+                width: 400px;
+                color: #0459a5;
+            }
+
+            .event {
+                font-size: 25px;
+                font-family: 'Oswald', sans-serif;
+                margin: 20px auto;
+                width: 400px;
+                text-transform: uppercase;
+                color: #0459a5;
+            }
+
+            .date-sign {
+                font-family: 'Roboto', sans-serif;
+                margin: 56px 50px 24px 55px;
+                text-transform: uppercase;
+                font-size: 14px;
+                color: #0459a5;
+            }
+
+            .date-sign .border {
+                border: none !important;
+                border-bottom: 2px solid #0459a5 !important;
+                font-size: 25px;
+                font-style: italic;
+                margin: 20px 20px 6px 25px;
+            }
+
+            .event-description {
+                font-family: 'Roboto', sans-serif;
+                font-size: 12px;
+                font-weight: 600;
+                padding: 10px;
+            }
+
+            :root {
+                --skintone-color: #0459a5;
+                --light-color: #ffffff;
+            }
+
+            .main {
+                height: 100%;
+            }
+
+            body {
+                padding: 0;
+                margin: 0;
+                height: 100%;
+            }
+
+            .text-tan {
+                color: #0459a5;
+            }
+
+            .body {
+                height: 100%;
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+                background-size: 140% !important;
+                background-repeat: no-repeat !important;
+                background-position: center !important;
+            }
+
+            @media (min-width: 992px) {
+                .body {
+                    background-size: 148vh !important;
+                    background-repeat: no-repeat !important;
+                    background-position: 50% -31vh !important;
+                }
+            }
+
+            .row {
+                margin-right: 0;
+                margin-left: 0;
+            }
+
+            .social-row {
+                display: flex;
+                flex-direction: column;
+                right: 0;
+                position: absolute;
+            }
+
+            @media (min-width: 768px) {
+                .social-row {
+                    position: relative;
+                    flex-direction: row;
+                    justify-content: flex-end;
+                }
+            }
+
+            .social-row a {
+                width: 2em;
+                height: 2em;
+                background-repeat: no-repeat;
+                background-size: contain;
+                padding: 1em 0;
+                z-index: 99;
+                margin-bottom: 1em;
+                margin-right: 1em;
+            }
+
+            @media (min-width: 768px) {
+                .social-row a {
+                    width: 2.5em;
+                    height: 2.5em;
+                    padding: 1em 0;
+                    margin-bottom: 0;
+                }
+            }
+
+            @media (min-width: 1200px) {
+                .social-row a {
+                    width: 3em;
+                    height: 3em;
+                    padding: 0;
+                }
+            }
+
+            .inner-border {
+                display: flex;
+                justify-content: center;
+                flex-direction: column;
+            }
+
+            .outer-border {
+                border: 2px solid #0459a5;
+                height: 99%;
+                width: 98%;
+                padding: 6px;
+                margin: 0 auto;
+            }
+
+            @media (min-width: 992px) {
+                .outer-border {
+                    height: 94%;
+                }
+            }
+
+            .mid-border {
+                border: 6px solid #0459a5;
+                height: 100%;
+                width: 100%;
+                padding: 6px;
+                margin: auto;
+            }
+
+            .inner-border {
+                position: relative;
+                border: 2px solid #0459a5;
+                height: 100%;
+                width: 100%;
+                margin: auto;
+            }
+
+            /* Decorations */
+            .corner-decoration {
+                position: absolute;
+                width: 3em;
+                margin: -3px;
+            }
+
+            @media (min-width: 768px) {
+                .corner-decoration {
+                    width: 3.5em;
+                    margin: -4px;
+                }
+            }
+
+            @media (min-width: 992px) {
+                .corner-decoration {
+                    width: 4em;
+                    margin: -5px;
+                }
+            }
+
+            @media (min-width: 1200px) {
+                .corner-decoration {
+                    width: 9em;
+                }
+            }
+
+            .corner-decoration.corner-left-top {
+                left: 0;
+                top: -16;
+            }
+
+            .corner-decoration.corner-right-top {
+                top: -16;
+                right: 0;
+                -webkit-transform: scaleX(-1);
+                transform: scaleX(-1);
+            }
+
+            .corner-decoration.corner-right-bottom {
+                right: 0;
+                bottom: -16;
+                -webkit-transform: scale(-1);
+                transform: scale(-1);
+            }
+
+            .corner-decoration.corner-left-bottom {
+                left: 0;
+                bottom: -16;
+                -webkit-transform: scaleY(-1);
+                transform: scaleY(-1);
+            }
+        </style>
+    </head>
+
+    <body>
+        <div class="body fancy-border">
+            <!-- Page Content -->
+            <div class="body dark-background">
+                <div class="outer-border">
+                    <div>
+                        <div class="inner-border">
+                            <img
+                                class="corner-decoration corner-left-top"
+                                src="https://res.cloudinary.com/beraimlabs/image/upload/v1627300894/corner_design_ornament_pfwguu.svg"
+                            />
+                            <img
+                                class="corner-decoration corner-right-top"
+                                src="https://res.cloudinary.com/beraimlabs/image/upload/v1627300894/corner_design_ornament_pfwguu.svg"
+                            />
+                            <img
+                                class="corner-decoration corner-right-bottom"
+                                src="https://res.cloudinary.com/beraimlabs/image/upload/v1627300894/corner_design_ornament_pfwguu.svg"
+                            />
+                            <img
+                                class="corner-decoration corner-left-bottom"
+                                src="https://res.cloudinary.com/beraimlabs/image/upload/v1627300894/corner_design_ornament_pfwguu.svg"
+                            />
+
+                            <!-- Page Content -->
+                            <div class="container">
+                                <div>
+                                    <div class="institute-logo">
+                                        <img
+                                            src="https://res.cloudinary.com/beraimlabs/image/upload/v1626949325/beraim-logo-dark_ozozux.png"
+                                            width="250"
+                                        />
+                                    </div>
+                                    <div class="marquee">Certificate of Achievement</div>
+
+                                    <div class="assignment">This certificate is awarded to</div>
+
+                                    <div class="person">Joe Nathan</div>
+
+                                    <div class="reason">completed the</div>
+
+                                    <div class="event">Event Name</div>
+
+                                    <div class="event-description">
+                                        <div class="row">
+                                            <div class="col-12">
+                                                The University of Jammu and Kashmir was founded in the year 1948. In the year 1969 it was
+                                                bifurcated into two full-fledged Universities: University of Kashmir.into two full-fledged
+                                                Universities: Univer adjshdjhdjhdadad
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                    <div class="row date-sign">
+                                        <div class="col-4" style="margin: 20px 20px 6px 25px">
+                                            <div class="border"></div>
+                                            Instructor
+                                        </div>
+                                        <div class="col-4"></div>
+                                        <div class="col-4" style="margin: 20px 25px 6px -80px">
+                                            <div class="border"></div>
+                                            Date
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>

@@ -1,0 +1,7 @@
+SET ANSI_NULLS ON
+
+SET QUOTED_IDENTIFIER ON
+
+-- Institute Table
+
+ALTER TABLE [dbo].[Institute] ADD [Icon] NVARCHAR(MAX) NULL;
